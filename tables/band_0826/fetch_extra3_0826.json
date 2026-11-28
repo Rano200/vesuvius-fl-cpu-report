@@ -1,0 +1,33 @@
+{
+ "nx": {
+  "requested": 32768,
+  "fetched": 7682,
+  "empty_404": 25086,
+  "failed": 0,
+  "cz": [
+   62,
+   69
+  ]
+ },
+ "ny": {
+  "requested": 32768,
+  "fetched": 7682,
+  "empty_404": 25086,
+  "failed": 0,
+  "cz": [
+   62,
+   69
+  ]
+ },
+ "grad_mag": {
+  "requested": 32768,
+  "fetched": 7682,
+  "empty_404": 25086,
+  "failed": 0,
+  "cz": [
+   62,
+   69
+  ]
+ },
+ "note": "143 code-000 transfers re-requested (18 200, 125 404); 4 truncated chunks found by blosc check and refetched"
+}

@@ -1,0 +1,131 @@
+2026-11-28T06:07:54 scaled per-step counts by 0.032 for the 300-slice z-range [7222, 7522) (reference 9500 slices):
+2026-11-28T06:07:54   sample_count_patches_per_step=11
+2026-11-28T06:07:54   sample_count_patches_per_step_for_dt=8
+2026-11-28T06:07:54   sample_count_relative_winding_pcls=2
+2026-11-28T06:07:54   sample_count_absolute_winding_pcls=2
+2026-11-28T06:07:54   sample_count_unattached_pcls_per_step=3
+2026-11-28T06:07:54   sample_count_tracks_per_step=1516
+2026-11-28T06:07:54   sample_count_dense_normal_points=1895
+2026-11-28T06:07:54   sample_count_fiber_direction_points=1895
+2026-11-28T06:07:54   sample_count_winding_model_relative_pairs=4042
+2026-11-28T06:07:54   sample_count_winding_model_density_pairs=4042
+2026-11-28T06:07:54   sample_count_regularisation_points=142
+2026-11-28T06:07:54   sample_count_shell_samples=776
+2026-11-28T06:07:54 PROGRESS Loading umbilicus — elapsed 0s
+2026-11-28T06:07:54 PROGRESS Opening scroll volume — elapsed 0s
+2026-11-28T06:07:54 loading volume zarr
+2026-11-28T06:07:55 PROGRESS Loading fiber direction samples — elapsed 0s
+2026-11-28T06:07:55 PROGRESS Reading object-store inputs — empty.vcobj — elapsed 0s
+2026-11-28T06:07:55 PROGRESS Reading the selected inputs — head — elapsed 0s
+2026-11-28T06:07:55 PROGRESS Reading the selected inputs — commit 0 — elapsed 0s
+2026-11-28T06:07:55 fiber-patch normals: lasagna at scale 4 (pack /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/normals_g2)
+2026-11-28T06:07:55 link refresh: full: the store has no link marker
+2026-11-28T06:07:55 PROGRESS Reading the inputs at commit 0 — selection — elapsed 0s
+2026-11-28T06:07:55 link refresh pcl_patch: skipped (no selected surfaces or point collections)
+2026-11-28T06:07:55 link refresh fiber_patch: skipped (no selected surfaces or fibers)
+2026-11-28T06:07:55 link refresh patch_overlap: skipped (no selected surfaces)
+2026-11-28T06:07:55 link refresh: full refresh (the store has no link marker) took 0.0 s
+2026-11-28T06:07:55 object-store inputs frozen: digest 7892890652fb32b5
+2026-11-28T06:07:55  loaded 0 patches from the object store
+2026-11-28T06:07:55 object store /tmp/fl/in/empty.vcobj (2c2f315c-0f74-4522-ba17-ad3b9c658cd2, generation 29b5cdaf-9713-44d0-97e4-074355732fb2)
+2026-11-28T06:07:55 fit volume 20250821151737 (configured); units: reference-volume voxels (ZYX)
+2026-11-28T06:07:55 surfaces: 0 selected (0 UUID(s))
+2026-11-28T06:07:55 point collections: 0 selected (0 UUID(s))
+2026-11-28T06:07:55 fibers: 0 selected (0 UUID(s))
+2026-11-28T06:07:55 tracks: 0 selected (0 UUID(s))
+2026-11-28T06:07:55 outer shell: none (no surface tagged spiral-outer-shell)
+2026-11-28T06:07:55 relationships consumed (pending and approved): none
+2026-11-28T06:07:55 constraints: fiber branches 0, patch overlaps unused (input_use_patch_overlaps off) 0, patches 0
+2026-11-28T06:07:55 views: 0 cross-patch (none), 0 strips (none)
+2026-11-28T06:07:55 fiber links: 0 in 0 component(s); 0 merged cross-patch fiber component(s)
+2026-11-28T06:07:55 patch overlaps: 0 edge(s) as 0 pair view(s)
+2026-11-28T06:07:55 pcls: 0 cross-patch, 0 unattached
+2026-11-28T06:07:55   cross-patch sampling groups: 
+2026-11-28T06:07:55   unattached sampling groups: 
+2026-11-28T06:07:55 PROGRESS Preparing patch sampling — elapsed 0s
+2026-11-28T06:07:55 fitting 0 patches
+2026-11-28T06:07:55 object-store input manifest: /tmp/fl/fit/probe/2026-11-28_PHerc0358_slice-7222-7522_0-patch/object_store_inputs.json
+2026-11-28T06:07:55 loading lasagna resident pools of url-a017fb462b7116948ac6508458df3eea, group 2
+2026-11-28T06:07:55 PROGRESS Loading normal volumes onto GPU — elapsed 0s
+2026-11-28T06:07:55 lasagna normals: resident pool 3,562/9,431 bricks of (32, 32, 32) x2 channel(s) (0.22 GiB) loaded in 0.1s from normals_g2
+2026-11-28T06:07:55 PROGRESS Loading gradient volume onto GPU — elapsed 0s
+2026-11-28T06:07:55 lasagna grad_mag: resident pool 3,562/9,431 bricks of (32, 32, 32) x1 channel(s) (0.11 GiB) loaded in 0.1s from grad_mag_g2
+2026-11-28T06:07:55 PROGRESS Building verified-patch GPU atlas — 0 patches — elapsed 0s
+2026-11-28T06:07:55 PROGRESS Constructing spiral model — elapsed 0s
+2026-11-28T06:07:55 no outer-shell losses; using configured shell_outer_winding_idx = 130 for the dense and regularisation losses
+2026-11-28T06:07:55 PROGRESS Creating optimizer — elapsed 0s
+2026-11-28T06:07:59 PROGRESS Synchronizing model across GPU workers — elapsed 0s
+2026-11-28T06:07:59 theta topology ready (0.0s, peak RSS 0.98 GiB)
+2026-11-28T06:07:59 trainable parameters: 37,722,540 (150.9 MB) - gradient volume all-reduced every step in distributed mode
+2026-11-28T06:07:59 PROGRESS Optimizing — 0/400 iterations (0.0%) — elapsed 0s
+2026-11-28T06:07:59 flow field: no fused kernel on cpu, using the upsampled field (model_flow_field_direct_lr applies only where the kernel runs)
+2026-11-28T06:08:09 WARNING: loss_weight_dense_spacing_density > 0 but dense_spacing_mode='grad_mag'; this component runs only in 'winding_model' mode and is INACTIVE.
+2026-11-28T06:08:10 PROGRESS Optimizing — 1/400 iterations (0.2%) — 0.1 it/s — elapsed 11s — ETA 1h 12m
+2026-11-28T06:08:10 step 0: loss = 59.0, umbilicus = 4.8, sym_dirichlet = 1.1, dense_spacing = 13.4, dense_normals = 39.7, min_spacing = 0.0
+2026-11-28T06:08:17 PROGRESS Optimizing — 2/400 iterations (0.5%) — 0.1 it/s — elapsed 18s — ETA 1h 00m
+2026-11-28T06:08:34 PROGRESS Optimizing — 4/400 iterations (1.0%) — 0.1 it/s — elapsed 36s — ETA 58m 49s
+2026-11-28T06:08:43 PROGRESS Optimizing — 5/400 iterations (1.2%) — 0.1 it/s — elapsed 44s — ETA 57m 49s
+2026-11-28T06:08:58 PROGRESS Optimizing — 6/400 iterations (1.5%) — 0.1 it/s — elapsed 59s — ETA 1h 04m
+2026-11-28T06:09:04 PROGRESS Optimizing — 7/400 iterations (1.8%) — 0.1 it/s — elapsed 1m 06s — ETA 1h 01m
+2026-11-28T06:09:16 PROGRESS Optimizing — 8/400 iterations (2.0%) — 0.1 it/s — elapsed 1m 17s — ETA 1h 03m
+2026-11-28T06:09:27 PROGRESS Optimizing — 9/400 iterations (2.2%) — 0.1 it/s — elapsed 1m 29s — ETA 1h 04m
+2026-11-28T06:09:36 PROGRESS Optimizing — 11/400 iterations (2.8%) — 0.1 it/s — elapsed 1m 37s — ETA 57m 26s
+2026-11-28T06:09:50 PROGRESS Optimizing — 12/400 iterations (3.0%) — 0.1 it/s — elapsed 1m 52s — ETA 1h 00m
+2026-11-28T06:09:56 PROGRESS Optimizing — 14/400 iterations (3.5%) — 0.1 it/s — elapsed 1m 57s — ETA 53m 47s
+2026-11-28T06:10:01 PROGRESS Optimizing — 23/400 iterations (5.8%) — 0.2 it/s — elapsed 2m 02s — ETA 33m 25s
+2026-11-28T06:10:06 PROGRESS Optimizing — 32/400 iterations (8.0%) — 0.3 it/s — elapsed 2m 08s — ETA 24m 28s
+2026-11-28T06:10:12 PROGRESS Optimizing — 41/400 iterations (10.2%) — 0.3 it/s — elapsed 2m 13s — ETA 19m 24s
+2026-11-28T06:10:17 PROGRESS Optimizing — 50/400 iterations (12.5%) — 0.4 it/s — elapsed 2m 18s — ETA 16m 07s
+2026-11-28T06:10:22 PROGRESS Optimizing — 59/400 iterations (14.8%) — 0.4 it/s — elapsed 2m 23s — ETA 13m 49s
+2026-11-28T06:10:27 PROGRESS Optimizing — 68/400 iterations (17.0%) — 0.5 it/s — elapsed 2m 29s — ETA 12m 06s
+2026-11-28T06:10:33 PROGRESS Optimizing — 77/400 iterations (19.2%) — 0.5 it/s — elapsed 2m 34s — ETA 10m 47s
+2026-11-28T06:10:38 PROGRESS Optimizing — 86/400 iterations (21.5%) — 0.5 it/s — elapsed 2m 39s — ETA 9m 42s
+2026-11-28T06:10:43 PROGRESS Optimizing — 95/400 iterations (23.8%) — 0.6 it/s — elapsed 2m 45s — ETA 8m 49s
+2026-11-28T06:10:49 PROGRESS Optimizing — 104/400 iterations (26.0%) — 0.6 it/s — elapsed 2m 50s — ETA 8m 05s
+2026-11-28T06:10:54 PROGRESS Optimizing — 113/400 iterations (28.2%) — 0.6 it/s — elapsed 2m 55s — ETA 7m 26s
+2026-11-28T06:10:59 PROGRESS Optimizing — 122/400 iterations (30.5%) — 0.7 it/s — elapsed 3m 01s — ETA 6m 51s
+2026-11-28T06:11:05 PROGRESS Optimizing — 131/400 iterations (32.8%) — 0.7 it/s — elapsed 3m 06s — ETA 6m 22s
+2026-11-28T06:11:10 PROGRESS Optimizing — 140/400 iterations (35.0%) — 0.7 it/s — elapsed 3m 11s — ETA 5m 55s
+2026-11-28T06:11:15 PROGRESS Optimizing — 149/400 iterations (37.2%) — 0.8 it/s — elapsed 3m 17s — ETA 5m 31s
+2026-11-28T06:11:21 PROGRESS Optimizing — 158/400 iterations (39.5%) — 0.8 it/s — elapsed 3m 22s — ETA 5m 09s
+2026-11-28T06:11:26 PROGRESS Optimizing — 167/400 iterations (41.8%) — 0.8 it/s — elapsed 3m 27s — ETA 4m 49s
+2026-11-28T06:11:31 PROGRESS Optimizing — 176/400 iterations (44.0%) — 0.8 it/s — elapsed 3m 32s — ETA 4m 30s
+2026-11-28T06:11:36 PROGRESS Optimizing — 185/400 iterations (46.2%) — 0.9 it/s — elapsed 3m 38s — ETA 4m 13s
+2026-11-28T06:11:41 PROGRESS Optimizing — 194/400 iterations (48.5%) — 0.9 it/s — elapsed 3m 43s — ETA 3m 57s
+2026-11-28T06:11:46 step 200: loss = 37.1, umbilicus = 0.0, sym_dirichlet = 2.0, dense_spacing = 13.0, dense_normals = 22.1, min_spacing = 0.0
+2026-11-28T06:11:47 PROGRESS Optimizing — 202/400 iterations (50.5%) — 0.9 it/s — elapsed 3m 48s — ETA 3m 44s
+2026-11-28T06:11:52 PROGRESS Optimizing — 212/400 iterations (53.0%) — 0.9 it/s — elapsed 3m 54s — ETA 3m 27s
+2026-11-28T06:11:57 PROGRESS Optimizing — 221/400 iterations (55.2%) — 0.9 it/s — elapsed 3m 59s — ETA 3m 13s
+2026-11-28T06:12:03 PROGRESS Optimizing — 230/400 iterations (57.5%) — 0.9 it/s — elapsed 4m 04s — ETA 3m 01s
+2026-11-28T06:12:09 PROGRESS Optimizing — 239/400 iterations (59.8%) — 1.0 it/s — elapsed 4m 10s — ETA 2m 48s
+2026-11-28T06:12:14 PROGRESS Optimizing — 248/400 iterations (62.0%) — 1.0 it/s — elapsed 4m 15s — ETA 2m 36s
+2026-11-28T06:12:19 PROGRESS Optimizing — 257/400 iterations (64.2%) — 1.0 it/s — elapsed 4m 20s — ETA 2m 25s
+2026-11-28T06:12:24 PROGRESS Optimizing — 266/400 iterations (66.5%) — 1.0 it/s — elapsed 4m 26s — ETA 2m 14s
+2026-11-28T06:12:30 PROGRESS Optimizing — 275/400 iterations (68.8%) — 1.0 it/s — elapsed 4m 31s — ETA 2m 03s
+2026-11-28T06:12:35 PROGRESS Optimizing — 284/400 iterations (71.0%) — 1.0 it/s — elapsed 4m 37s — ETA 1m 53s
+2026-11-28T06:12:41 PROGRESS Optimizing — 293/400 iterations (73.2%) — 1.0 it/s — elapsed 4m 42s — ETA 1m 43s
+2026-11-28T06:12:46 PROGRESS Optimizing — 302/400 iterations (75.5%) — 1.1 it/s — elapsed 4m 47s — ETA 1m 33s
+2026-11-28T06:12:51 PROGRESS Optimizing — 311/400 iterations (77.8%) — 1.1 it/s — elapsed 4m 52s — ETA 1m 24s
+2026-11-28T06:12:56 PROGRESS Optimizing — 320/400 iterations (80.0%) — 1.1 it/s — elapsed 4m 57s — ETA 1m 14s
+2026-11-28T06:13:01 PROGRESS Optimizing — 329/400 iterations (82.2%) — 1.1 it/s — elapsed 5m 03s — ETA 1m 05s
+2026-11-28T06:13:07 PROGRESS Optimizing — 338/400 iterations (84.5%) — 1.1 it/s — elapsed 5m 08s — ETA 56s
+2026-11-28T06:13:12 PROGRESS Optimizing — 347/400 iterations (86.8%) — 1.1 it/s — elapsed 5m 13s — ETA 48s
+2026-11-28T06:13:17 PROGRESS Optimizing — 356/400 iterations (89.0%) — 1.1 it/s — elapsed 5m 19s — ETA 39s
+2026-11-28T06:13:23 PROGRESS Optimizing — 365/400 iterations (91.2%) — 1.1 it/s — elapsed 5m 24s — ETA 31s
+2026-11-28T06:13:28 PROGRESS Optimizing — 374/400 iterations (93.5%) — 1.1 it/s — elapsed 5m 30s — ETA 23s
+2026-11-28T06:13:34 PROGRESS Optimizing — 383/400 iterations (95.8%) — 1.1 it/s — elapsed 5m 35s — ETA 15s
+2026-11-28T06:13:39 PROGRESS Optimizing — 393/400 iterations (98.2%) — 1.2 it/s — elapsed 5m 41s — ETA 6s
+2026-11-28T06:13:44 PROGRESS Saving final checkpoint — checkpoint_fitted.ckpt — elapsed 0s
+2026-11-28T06:13:44 PROGRESS Computing satisfaction metrics and outputs — elapsed 0s
+2026-11-28T06:13:44 PROGRESS Evaluating verified patches — 0 patches — elapsed 0s
+2026-11-28T06:13:44 patch satisfaction: 0 patches, 0 quad centers, 0 forward + 0 inverse batches, 0.00s
+2026-11-28T06:13:44 satisfied_patches = 0/0 (0.0%)
+2026-11-28T06:13:44 satisfied_patches_area_weighted = 0.0/0.0 (0.0%)
+2026-11-28T06:13:44 boundary_satisfied_patches = 0/0 (0.0%)
+2026-11-28T06:13:44 satisfied_area = 0.0/0.0 (0.0%)
+2026-11-28T06:13:44 save_mesh fitted: winding range [10, 10)
+2026-11-28T06:13:44 PROGRESS Transforming final mesh — 0/1 chunks (0.0%) — elapsed 0s
+2026-11-28T06:13:45 splice rasterization: 0 eligible quads, 0 vertex batches, 0.00s
+2026-11-28T06:13:45 PROGRESS Writing final mesh windings — 0/20 windings (0.0%) — elapsed 0s
+2026-11-28T06:13:45 PROGRESS Writing final mesh windings — 20/20 windings (100.0%) — elapsed 0s — ETA 0s
+FIT_EXIT 0 06:13:46

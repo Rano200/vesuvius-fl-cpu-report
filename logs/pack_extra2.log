@@ -1,0 +1,27 @@
+07:31:49 Lasagna dataset url-a017fb462b7116948ac6508458df3eea (https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json), array 2
+07:31:49 normals: packing 18,301 chunks of (32, 32, 32) into bricks of (32, 32, 32) x2 channel(s), <= 1.1 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/normals_g2
+07:31:51 normals: 2,000/18,301 chunks, 2,000 bricks kept (11%, 1s)
+07:31:52 normals: 4,000/18,301 chunks, 4,000 bricks kept (22%, 2s)
+07:31:52 normals: 6,000/18,301 chunks, 6,000 bricks kept (33%, 3s)
+07:31:53 normals: 8,000/18,301 chunks, 8,000 bricks kept (44%, 4s)
+07:31:54 normals: 10,000/18,301 chunks, 10,000 bricks kept (55%, 5s)
+07:31:55 normals: 12,000/18,301 chunks, 12,000 bricks kept (66%, 6s)
+07:31:56 normals: 14,000/18,301 chunks, 14,000 bricks kept (76%, 7s)
+07:31:57 normals: 16,000/18,301 chunks, 16,000 bricks kept (87%, 7s)
+07:31:57 normals: 18,000/18,301 chunks, 18,000 bricks kept (98%, 8s)
+07:31:58 normals: 18,301/18,301 chunks, 18,301 bricks kept (100%, 8s)
+07:31:58 normals: done in 8s, 18,301 bricks = 1.1 GiB
+07:31:58 grad_mag: packing 18,301 chunks of (32, 32, 32) into bricks of (32, 32, 32) x1 channel(s), <= 0.6 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/grad_mag_g2
+07:31:59 grad_mag: 2,000/18,301 chunks, 2,000 bricks kept (11%, 1s)
+07:31:59 grad_mag: 4,000/18,301 chunks, 4,000 bricks kept (22%, 1s)
+07:32:00 grad_mag: 6,000/18,301 chunks, 6,000 bricks kept (33%, 2s)
+07:32:00 grad_mag: 8,000/18,301 chunks, 8,000 bricks kept (44%, 3s)
+07:32:01 grad_mag: 10,000/18,301 chunks, 10,000 bricks kept (55%, 3s)
+07:32:02 grad_mag: 12,000/18,301 chunks, 12,000 bricks kept (66%, 4s)
+07:32:02 grad_mag: 14,000/18,301 chunks, 14,000 bricks kept (76%, 4s)
+07:32:02 grad_mag: 16,000/18,301 chunks, 16,000 bricks kept (87%, 5s)
+07:32:03 grad_mag: 18,000/18,301 chunks, 18,000 bricks kept (98%, 5s)
+07:32:03 grad_mag: 18,301/18,301 chunks, 18,301 bricks kept (100%, 5s)
+07:32:03 grad_mag: done in 5s, 18,301 bricks = 0.6 GiB
+07:32:03 /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/normals_g2: verified 200 random voxels x2 channel(s); all match (0 differ only under the CT mask)
+07:32:03 /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/grad_mag_g2: verified 200 random voxels x1 channel(s); all match (0 differ only under the CT mask)

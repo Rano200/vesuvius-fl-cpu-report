@@ -1,0 +1,7 @@
+{"schema_version": 1, "volume_uuid": "20250821151737",
+ "scroll": {"name": "PHerc0358", "voxel_size_um": 9.362, "base_shape_zyx": [14744, 7783, 7783],
+            "z_direction_is_top_to_bottom": true, "left_handed_coordinates": false, "spiral_outward_sense": "ACW"},
+ "umbilicus": {"path": "/tmp/fl/in/umbilicus.json", "coordinate_scale": 1},
+ "lasagna": {"manifest": "/tmp/fl/in/lasagna/PHerc0358.lasagna.json",
+             "original_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json"},
+ "scroll_zarr": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/0"}

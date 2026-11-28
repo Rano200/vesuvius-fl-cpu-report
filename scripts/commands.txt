@@ -1,0 +1,12 @@
+05:45:15 villa main fetched ee9198c
+05:45:15 apt-get update+install (brief list + moreutils for ts) started bg
+05:45:34 started lasagna band fetch (cz54-61, cy/cx 0-60, nx/ny/grad_mag) and reader-v3 download bg
+05:46:17 build C (ink env) started bg
+05:47:34 apt done (no missing names). build A (spiral env) and build B (vc_render_tifxyz, -j3) started bg
+06:07:16 .venv/bin/python pack_resident_pools.py /tmp/fl/in/lasagna/PHerc0358.lasagna.json --as https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json --cache /tmp/fl/cache --what normals,grad_mag --io-threads 16 --verify 200
+06:07:36 pack round 1 failed: blosc decompression -1 on one truncated chunk from our fetch (ny 2/60/45/47) -> OUR SETUP; verified all 28290 chunks, refetched the 1 bad; rerun with --force
+06:07:50 ObjectStore.create empty.vcobj
+06:07:50 probe fit started: FIT_SPIRAL_DEVICE=cpu FIT_SPIRAL_OUT_DIR=/tmp/fl/fit/probe overrides_probe.json fit_spiral.py --inputs manifest.json --object-store empty.vcobj --object-store-author fl01 --cache /tmp/fl/cache
+06:14:05 main fit started (overrides_main.json, N=5000)
+06:25:07 flatten A probe test (nice 19): flatten_spiral_checkpoint.py probe ckpt /tmp/fl/export/probe_flat.tifxyz --umbilicus ... --lasagna-dir /tmp/fl/villa/lasagna --device cpu --voxel-size-um 9.362
+07:09:56 .venv/bin/python flatten_spiral_checkpoint.py /tmp/fl/fit/main/2026-11-28_PHerc0358_slice-7222-7522_0-patch/checkpoint_fitted.ckpt /tmp/fl/export/flat.tifxyz --umbilicus /tmp/fl/in/umbilicus.json --lasagna-dir /tmp/fl/villa/lasagna --device cpu --voxel-size-um 9.362

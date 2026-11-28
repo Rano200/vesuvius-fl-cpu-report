@@ -1,0 +1,603 @@
+2026-11-28T08:47:25 scaled per-step counts by 0.032 for the 300-slice z-range [8310, 8610) (reference 9500 slices):
+2026-11-28T08:47:25   sample_count_patches_per_step=11
+2026-11-28T08:47:25   sample_count_patches_per_step_for_dt=8
+2026-11-28T08:47:25   sample_count_relative_winding_pcls=2
+2026-11-28T08:47:25   sample_count_absolute_winding_pcls=2
+2026-11-28T08:47:25   sample_count_unattached_pcls_per_step=3
+2026-11-28T08:47:25   sample_count_tracks_per_step=1516
+2026-11-28T08:47:25   sample_count_dense_normal_points=1895
+2026-11-28T08:47:25   sample_count_fiber_direction_points=1895
+2026-11-28T08:47:25   sample_count_winding_model_relative_pairs=4042
+2026-11-28T08:47:25   sample_count_winding_model_density_pairs=4042
+2026-11-28T08:47:25   sample_count_regularisation_points=142
+2026-11-28T08:47:25   sample_count_shell_samples=776
+2026-11-28T08:47:25 PROGRESS Loading umbilicus — elapsed 0s
+2026-11-28T08:47:25 PROGRESS Opening scroll volume — elapsed 0s
+2026-11-28T08:47:25 loading volume zarr
+2026-11-28T08:47:25 PROGRESS Loading fiber direction samples — elapsed 0s
+2026-11-28T08:47:25 PROGRESS Reading object-store inputs — empty.vcobj — elapsed 0s
+2026-11-28T08:47:25 PROGRESS Reading the selected inputs — head — elapsed 0s
+2026-11-28T08:47:25 PROGRESS Reading the selected inputs — commit 0 — elapsed 0s
+2026-11-28T08:47:25 fiber-patch normals: lasagna at scale 4 (pack /tmp/fl/cache/lasagna/url-111a326a7598f8091d5d1d9545879a15/normals_g2)
+2026-11-28T08:47:25 link refresh: full: the store has no link marker
+2026-11-28T08:47:25 PROGRESS Reading the inputs at commit 0 — selection — elapsed 0s
+2026-11-28T08:47:26 link refresh pcl_patch: skipped (no selected surfaces or point collections)
+2026-11-28T08:47:26 link refresh fiber_patch: skipped (no selected surfaces or fibers)
+2026-11-28T08:47:26 link refresh patch_overlap: skipped (no selected surfaces)
+2026-11-28T08:47:26 link refresh: full refresh (the store has no link marker) took 0.0 s
+2026-11-28T08:47:26 object-store inputs frozen: digest beb9b80ceba4e655
+2026-11-28T08:47:26  loaded 0 patches from the object store
+2026-11-28T08:47:26 object store /tmp/fl/in826/empty.vcobj (26982c3d-75f9-4d4b-b3b6-163be941cad0, generation f9f30b2f-88e0-4fa5-8ba4-9b0d89db063b)
+2026-11-28T08:47:26 fit volume 20250821151701 (configured); units: reference-volume voxels (ZYX)
+2026-11-28T08:47:26 surfaces: 0 selected (0 UUID(s))
+2026-11-28T08:47:26 point collections: 0 selected (0 UUID(s))
+2026-11-28T08:47:26 fibers: 0 selected (0 UUID(s))
+2026-11-28T08:47:26 tracks: 0 selected (0 UUID(s))
+2026-11-28T08:47:26 outer shell: none (no surface tagged spiral-outer-shell)
+2026-11-28T08:47:26 relationships consumed (pending and approved): none
+2026-11-28T08:47:26 constraints: fiber branches 0, patch overlaps unused (input_use_patch_overlaps off) 0, patches 0
+2026-11-28T08:47:26 views: 0 cross-patch (none), 0 strips (none)
+2026-11-28T08:47:26 fiber links: 0 in 0 component(s); 0 merged cross-patch fiber component(s)
+2026-11-28T08:47:26 patch overlaps: 0 edge(s) as 0 pair view(s)
+2026-11-28T08:47:26 pcls: 0 cross-patch, 0 unattached
+2026-11-28T08:47:26   cross-patch sampling groups: 
+2026-11-28T08:47:26   unattached sampling groups: 
+2026-11-28T08:47:26 PROGRESS Preparing patch sampling — elapsed 0s
+2026-11-28T08:47:26 fitting 0 patches
+2026-11-28T08:47:26 object-store input manifest: /tmp/fl/fit/f826/2026-11-28_PHerc0826_slice-8310-8610_0-patch/object_store_inputs.json
+2026-11-28T08:47:26 loading lasagna resident pools of url-111a326a7598f8091d5d1d9545879a15, group 2
+2026-11-28T08:47:26 PROGRESS Loading normal volumes onto GPU — elapsed 0s
+2026-11-28T08:47:26 lasagna normals: resident pool 3,860/7,683 bricks of (32, 32, 32) x2 channel(s) (0.24 GiB) loaded in 0.1s from normals_g2
+2026-11-28T08:47:26 PROGRESS Loading gradient volume onto GPU — elapsed 0s
+2026-11-28T08:47:26 lasagna grad_mag: resident pool 3,860/7,683 bricks of (32, 32, 32) x1 channel(s) (0.12 GiB) loaded in 0.1s from grad_mag_g2
+2026-11-28T08:47:26 PROGRESS Building verified-patch GPU atlas — 0 patches — elapsed 0s
+2026-11-28T08:47:26 PROGRESS Constructing spiral model — elapsed 0s
+2026-11-28T08:47:26 no outer-shell losses; using configured shell_outer_winding_idx = 130 for the dense and regularisation losses
+2026-11-28T08:47:26 PROGRESS Creating optimizer — elapsed 0s
+2026-11-28T08:47:26 PROGRESS Synchronizing model across GPU workers — elapsed 0s
+2026-11-28T08:47:26 theta topology ready (0.0s, peak RSS 1.00 GiB)
+2026-11-28T08:47:26 trainable parameters: 37,722,540 (150.9 MB) - gradient volume all-reduced every step in distributed mode
+2026-11-28T08:47:26 PROGRESS Optimizing — 0/5,000 iterations (0.0%) — elapsed 0s
+2026-11-28T08:47:26 flow field: no fused kernel on cpu, using the upsampled field (model_flow_field_direct_lr applies only where the kernel runs)
+2026-11-28T08:47:27 WARNING: loss_weight_dense_spacing_density > 0 but dense_spacing_mode='grad_mag'; this component runs only in 'winding_model' mode and is INACTIVE.
+2026-11-28T08:47:27 step 0: loss = 72.5, umbilicus = 5.8, sym_dirichlet = 2.3, dense_spacing = 9.8, dense_normals = 54.6, min_spacing = 0.0
+2026-11-28T08:47:32 PROGRESS Optimizing — 9/5,000 iterations (0.2%) — 1.7 it/s — elapsed 5s — ETA 49m 35s
+2026-11-28T08:47:37 PROGRESS Optimizing — 19/5,000 iterations (0.4%) — 1.8 it/s — elapsed 11s — ETA 46m 45s
+2026-11-28T08:47:42 PROGRESS Optimizing — 26/5,000 iterations (0.5%) — 1.7 it/s — elapsed 16s — ETA 50m 09s
+2026-11-28T08:47:47 PROGRESS Optimizing — 35/5,000 iterations (0.7%) — 1.7 it/s — elapsed 21s — ETA 49m 23s
+2026-11-28T08:47:53 PROGRESS Optimizing — 45/5,000 iterations (0.9%) — 1.7 it/s — elapsed 26s — ETA 48m 20s
+2026-11-28T08:47:58 PROGRESS Optimizing — 53/5,000 iterations (1.1%) — 1.7 it/s — elapsed 32s — ETA 49m 03s
+2026-11-28T08:48:03 PROGRESS Optimizing — 64/5,000 iterations (1.3%) — 1.7 it/s — elapsed 37s — ETA 47m 27s
+2026-11-28T08:48:08 PROGRESS Optimizing — 75/5,000 iterations (1.5%) — 1.8 it/s — elapsed 42s — ETA 45m 56s
+2026-11-28T08:48:13 PROGRESS Optimizing — 85/5,000 iterations (1.7%) — 1.8 it/s — elapsed 47s — ETA 45m 18s
+2026-11-28T08:48:19 PROGRESS Optimizing — 96/5,000 iterations (1.9%) — 1.8 it/s — elapsed 52s — ETA 44m 31s
+2026-11-28T08:48:24 PROGRESS Optimizing — 106/5,000 iterations (2.1%) — 1.8 it/s — elapsed 58s — ETA 44m 26s
+2026-11-28T08:48:29 PROGRESS Optimizing — 115/5,000 iterations (2.3%) — 1.8 it/s — elapsed 1m 03s — ETA 44m 36s
+2026-11-28T08:48:34 PROGRESS Optimizing — 124/5,000 iterations (2.5%) — 1.8 it/s — elapsed 1m 08s — ETA 44m 35s
+2026-11-28T08:48:39 PROGRESS Optimizing — 133/5,000 iterations (2.7%) — 1.8 it/s — elapsed 1m 13s — ETA 44m 35s
+2026-11-28T08:48:45 PROGRESS Optimizing — 143/5,000 iterations (2.9%) — 1.8 it/s — elapsed 1m 19s — ETA 44m 34s
+2026-11-28T08:48:50 PROGRESS Optimizing — 152/5,000 iterations (3.0%) — 1.8 it/s — elapsed 1m 24s — ETA 44m 35s
+2026-11-28T08:48:55 PROGRESS Optimizing — 161/5,000 iterations (3.2%) — 1.8 it/s — elapsed 1m 29s — ETA 44m 38s
+2026-11-28T08:49:01 PROGRESS Optimizing — 170/5,000 iterations (3.4%) — 1.8 it/s — elapsed 1m 34s — ETA 44m 41s
+2026-11-28T08:49:06 PROGRESS Optimizing — 179/5,000 iterations (3.6%) — 1.8 it/s — elapsed 1m 40s — ETA 44m 41s
+2026-11-28T08:49:11 PROGRESS Optimizing — 188/5,000 iterations (3.8%) — 1.8 it/s — elapsed 1m 45s — ETA 44m 37s
+2026-11-28T08:49:16 PROGRESS Optimizing — 198/5,000 iterations (4.0%) — 1.8 it/s — elapsed 1m 50s — ETA 44m 31s
+2026-11-28T08:49:18 step 200: loss = 42.0, umbilicus = 0.0, sym_dirichlet = 4.6, dense_spacing = 8.8, dense_normals = 28.6, min_spacing = 0.0
+2026-11-28T08:49:22 PROGRESS Optimizing — 208/5,000 iterations (4.2%) — 1.8 it/s — elapsed 1m 56s — ETA 44m 23s
+2026-11-28T08:49:27 PROGRESS Optimizing — 218/5,000 iterations (4.4%) — 1.8 it/s — elapsed 2m 01s — ETA 44m 15s
+2026-11-28T08:49:33 PROGRESS Optimizing — 227/5,000 iterations (4.5%) — 1.8 it/s — elapsed 2m 06s — ETA 44m 12s
+2026-11-28T08:49:38 PROGRESS Optimizing — 236/5,000 iterations (4.7%) — 1.8 it/s — elapsed 2m 11s — ETA 44m 11s
+2026-11-28T08:49:43 PROGRESS Optimizing — 245/5,000 iterations (4.9%) — 1.8 it/s — elapsed 2m 16s — ETA 44m 08s
+2026-11-28T08:49:48 PROGRESS Optimizing — 254/5,000 iterations (5.1%) — 1.8 it/s — elapsed 2m 21s — ETA 44m 03s
+2026-11-28T08:49:53 PROGRESS Optimizing — 264/5,000 iterations (5.3%) — 1.8 it/s — elapsed 2m 27s — ETA 43m 49s
+2026-11-28T08:49:58 PROGRESS Optimizing — 275/5,000 iterations (5.5%) — 1.8 it/s — elapsed 2m 32s — ETA 43m 28s
+2026-11-28T08:50:04 PROGRESS Optimizing — 286/5,000 iterations (5.7%) — 1.8 it/s — elapsed 2m 37s — ETA 43m 10s
+2026-11-28T08:50:09 PROGRESS Optimizing — 296/5,000 iterations (5.9%) — 1.8 it/s — elapsed 2m 43s — ETA 43m 04s
+2026-11-28T08:50:14 PROGRESS Optimizing — 305/5,000 iterations (6.1%) — 1.8 it/s — elapsed 2m 48s — ETA 43m 02s
+2026-11-28T08:50:19 PROGRESS Optimizing — 315/5,000 iterations (6.3%) — 1.8 it/s — elapsed 2m 53s — ETA 42m 54s
+2026-11-28T08:50:25 PROGRESS Optimizing — 325/5,000 iterations (6.5%) — 1.8 it/s — elapsed 2m 58s — ETA 42m 44s
+2026-11-28T08:50:30 PROGRESS Optimizing — 334/5,000 iterations (6.7%) — 1.8 it/s — elapsed 3m 03s — ETA 42m 41s
+2026-11-28T08:50:35 PROGRESS Optimizing — 344/5,000 iterations (6.9%) — 1.8 it/s — elapsed 3m 09s — ETA 42m 37s
+2026-11-28T08:50:41 PROGRESS Optimizing — 354/5,000 iterations (7.1%) — 1.8 it/s — elapsed 3m 14s — ETA 42m 30s
+2026-11-28T08:50:46 PROGRESS Optimizing — 364/5,000 iterations (7.3%) — 1.8 it/s — elapsed 3m 20s — ETA 42m 24s
+2026-11-28T08:50:51 PROGRESS Optimizing — 373/5,000 iterations (7.5%) — 1.8 it/s — elapsed 3m 25s — ETA 42m 22s
+2026-11-28T08:50:57 PROGRESS Optimizing — 384/5,000 iterations (7.7%) — 1.8 it/s — elapsed 3m 30s — ETA 42m 08s
+2026-11-28T08:51:02 PROGRESS Optimizing — 393/5,000 iterations (7.9%) — 1.8 it/s — elapsed 3m 35s — ETA 42m 05s
+2026-11-28T08:51:06 step 400: loss = 37.3, umbilicus = 0.0, sym_dirichlet = 5.1, dense_spacing = 8.7, dense_normals = 23.6, min_spacing = 0.0
+2026-11-28T08:51:07 PROGRESS Optimizing — 403/5,000 iterations (8.1%) — 1.8 it/s — elapsed 3m 41s — ETA 42m 00s
+2026-11-28T08:51:13 PROGRESS Optimizing — 413/5,000 iterations (8.3%) — 1.8 it/s — elapsed 3m 46s — ETA 41m 55s
+2026-11-28T08:51:18 PROGRESS Optimizing — 422/5,000 iterations (8.4%) — 1.8 it/s — elapsed 3m 52s — ETA 41m 52s
+2026-11-28T08:51:23 PROGRESS Optimizing — 431/5,000 iterations (8.6%) — 1.8 it/s — elapsed 3m 57s — ETA 41m 48s
+2026-11-28T08:51:28 PROGRESS Optimizing — 441/5,000 iterations (8.8%) — 1.8 it/s — elapsed 4m 02s — ETA 41m 43s
+2026-11-28T08:51:34 PROGRESS Optimizing — 451/5,000 iterations (9.0%) — 1.8 it/s — elapsed 4m 08s — ETA 41m 37s
+2026-11-28T08:51:39 PROGRESS Optimizing — 461/5,000 iterations (9.2%) — 1.8 it/s — elapsed 4m 13s — ETA 41m 31s
+2026-11-28T08:51:45 PROGRESS Optimizing — 471/5,000 iterations (9.4%) — 1.8 it/s — elapsed 4m 18s — ETA 41m 23s
+2026-11-28T08:51:50 PROGRESS Optimizing — 480/5,000 iterations (9.6%) — 1.8 it/s — elapsed 4m 23s — ETA 41m 20s
+2026-11-28T08:51:55 PROGRESS Optimizing — 489/5,000 iterations (9.8%) — 1.8 it/s — elapsed 4m 29s — ETA 41m 17s
+2026-11-28T08:52:00 PROGRESS Optimizing — 499/5,000 iterations (10.0%) — 1.8 it/s — elapsed 4m 34s — ETA 41m 07s
+2026-11-28T08:52:05 PROGRESS Optimizing — 509/5,000 iterations (10.2%) — 1.8 it/s — elapsed 4m 39s — ETA 41m 02s
+2026-11-28T08:52:10 PROGRESS Optimizing — 518/5,000 iterations (10.4%) — 1.8 it/s — elapsed 4m 44s — ETA 40m 58s
+2026-11-28T08:52:16 PROGRESS Optimizing — 528/5,000 iterations (10.6%) — 1.8 it/s — elapsed 4m 50s — ETA 40m 52s
+2026-11-28T08:52:21 PROGRESS Optimizing — 537/5,000 iterations (10.7%) — 1.8 it/s — elapsed 4m 55s — ETA 40m 49s
+2026-11-28T08:52:26 PROGRESS Optimizing — 547/5,000 iterations (10.9%) — 1.8 it/s — elapsed 5m 00s — ETA 40m 41s
+2026-11-28T08:52:31 PROGRESS Optimizing — 558/5,000 iterations (11.2%) — 1.8 it/s — elapsed 5m 05s — ETA 40m 28s
+2026-11-28T08:52:37 PROGRESS Optimizing — 568/5,000 iterations (11.4%) — 1.8 it/s — elapsed 5m 10s — ETA 40m 22s
+2026-11-28T08:52:42 PROGRESS Optimizing — 577/5,000 iterations (11.5%) — 1.8 it/s — elapsed 5m 16s — ETA 40m 19s
+2026-11-28T08:52:47 PROGRESS Optimizing — 586/5,000 iterations (11.7%) — 1.8 it/s — elapsed 5m 21s — ETA 40m 15s
+2026-11-28T08:52:52 PROGRESS Optimizing — 595/5,000 iterations (11.9%) — 1.8 it/s — elapsed 5m 26s — ETA 40m 11s
+2026-11-28T08:52:55 step 600: loss = 35.7, umbilicus = 0.0, sym_dirichlet = 5.5, dense_spacing = 8.5, dense_normals = 21.8, min_spacing = 0.0
+2026-11-28T08:52:57 PROGRESS Optimizing — 604/5,000 iterations (12.1%) — 1.8 it/s — elapsed 5m 31s — ETA 40m 07s
+2026-11-28T08:53:02 PROGRESS Optimizing — 613/5,000 iterations (12.3%) — 1.8 it/s — elapsed 5m 36s — ETA 40m 04s
+2026-11-28T08:53:07 PROGRESS Optimizing — 623/5,000 iterations (12.5%) — 1.8 it/s — elapsed 5m 41s — ETA 39m 56s
+2026-11-28T08:53:13 PROGRESS Optimizing — 634/5,000 iterations (12.7%) — 1.8 it/s — elapsed 5m 46s — ETA 39m 45s
+2026-11-28T08:53:18 PROGRESS Optimizing — 644/5,000 iterations (12.9%) — 1.8 it/s — elapsed 5m 52s — ETA 39m 39s
+2026-11-28T08:53:23 PROGRESS Optimizing — 654/5,000 iterations (13.1%) — 1.8 it/s — elapsed 5m 57s — ETA 39m 32s
+2026-11-28T08:53:28 PROGRESS Optimizing — 664/5,000 iterations (13.3%) — 1.8 it/s — elapsed 6m 02s — ETA 39m 24s
+2026-11-28T08:53:34 PROGRESS Optimizing — 675/5,000 iterations (13.5%) — 1.8 it/s — elapsed 6m 07s — ETA 39m 14s
+2026-11-28T08:53:39 PROGRESS Optimizing — 686/5,000 iterations (13.7%) — 1.8 it/s — elapsed 6m 13s — ETA 39m 04s
+2026-11-28T08:53:44 PROGRESS Optimizing — 697/5,000 iterations (13.9%) — 1.8 it/s — elapsed 6m 18s — ETA 38m 53s
+2026-11-28T08:53:50 PROGRESS Optimizing — 708/5,000 iterations (14.2%) — 1.8 it/s — elapsed 6m 23s — ETA 38m 43s
+2026-11-28T08:53:55 PROGRESS Optimizing — 718/5,000 iterations (14.4%) — 1.8 it/s — elapsed 6m 28s — ETA 38m 36s
+2026-11-28T08:54:00 PROGRESS Optimizing — 728/5,000 iterations (14.6%) — 1.8 it/s — elapsed 6m 34s — ETA 38m 31s
+2026-11-28T08:54:06 PROGRESS Optimizing — 738/5,000 iterations (14.8%) — 1.8 it/s — elapsed 6m 39s — ETA 38m 26s
+2026-11-28T08:54:11 PROGRESS Optimizing — 747/5,000 iterations (14.9%) — 1.8 it/s — elapsed 6m 44s — ETA 38m 22s
+2026-11-28T08:54:16 PROGRESS Optimizing — 757/5,000 iterations (15.1%) — 1.8 it/s — elapsed 6m 50s — ETA 38m 17s
+2026-11-28T08:54:22 PROGRESS Optimizing — 767/5,000 iterations (15.3%) — 1.8 it/s — elapsed 6m 55s — ETA 38m 11s
+2026-11-28T08:54:27 PROGRESS Optimizing — 777/5,000 iterations (15.5%) — 1.8 it/s — elapsed 7m 00s — ETA 38m 05s
+2026-11-28T08:54:32 PROGRESS Optimizing — 788/5,000 iterations (15.8%) — 1.9 it/s — elapsed 7m 06s — ETA 37m 56s
+2026-11-28T08:54:37 PROGRESS Optimizing — 799/5,000 iterations (16.0%) — 1.9 it/s — elapsed 7m 11s — ETA 37m 46s
+2026-11-28T08:54:38 step 800: loss = 33.9, umbilicus = 0.0, sym_dirichlet = 5.3, dense_spacing = 8.3, dense_normals = 20.2, min_spacing = 0.0
+2026-11-28T08:54:42 PROGRESS Optimizing — 810/5,000 iterations (16.2%) — 1.9 it/s — elapsed 7m 16s — ETA 37m 36s
+2026-11-28T08:54:48 PROGRESS Optimizing — 821/5,000 iterations (16.4%) — 1.9 it/s — elapsed 7m 21s — ETA 37m 26s
+2026-11-28T08:54:53 PROGRESS Optimizing — 831/5,000 iterations (16.6%) — 1.9 it/s — elapsed 7m 26s — ETA 37m 20s
+2026-11-28T08:54:58 PROGRESS Optimizing — 841/5,000 iterations (16.8%) — 1.9 it/s — elapsed 7m 32s — ETA 37m 15s
+2026-11-28T08:55:03 PROGRESS Optimizing — 850/5,000 iterations (17.0%) — 1.9 it/s — elapsed 7m 37s — ETA 37m 12s
+2026-11-28T08:55:09 PROGRESS Optimizing — 859/5,000 iterations (17.2%) — 1.9 it/s — elapsed 7m 42s — ETA 37m 08s
+2026-11-28T08:55:14 PROGRESS Optimizing — 869/5,000 iterations (17.4%) — 1.9 it/s — elapsed 7m 47s — ETA 37m 02s
+2026-11-28T08:55:19 PROGRESS Optimizing — 880/5,000 iterations (17.6%) — 1.9 it/s — elapsed 7m 53s — ETA 36m 54s
+2026-11-28T08:55:24 PROGRESS Optimizing — 889/5,000 iterations (17.8%) — 1.9 it/s — elapsed 7m 58s — ETA 36m 50s
+2026-11-28T08:55:30 PROGRESS Optimizing — 899/5,000 iterations (18.0%) — 1.9 it/s — elapsed 8m 04s — ETA 36m 46s
+2026-11-28T08:55:35 PROGRESS Optimizing — 909/5,000 iterations (18.2%) — 1.9 it/s — elapsed 8m 09s — ETA 36m 40s
+2026-11-28T08:55:41 PROGRESS Optimizing — 919/5,000 iterations (18.4%) — 1.9 it/s — elapsed 8m 14s — ETA 36m 34s
+2026-11-28T08:55:46 PROGRESS Optimizing — 929/5,000 iterations (18.6%) — 1.9 it/s — elapsed 8m 19s — ETA 36m 29s
+2026-11-28T08:55:51 PROGRESS Optimizing — 939/5,000 iterations (18.8%) — 1.9 it/s — elapsed 8m 25s — ETA 36m 24s
+2026-11-28T08:55:56 PROGRESS Optimizing — 948/5,000 iterations (19.0%) — 1.9 it/s — elapsed 8m 30s — ETA 36m 20s
+2026-11-28T08:56:02 PROGRESS Optimizing — 958/5,000 iterations (19.2%) — 1.9 it/s — elapsed 8m 35s — ETA 36m 15s
+2026-11-28T08:56:07 PROGRESS Optimizing — 968/5,000 iterations (19.4%) — 1.9 it/s — elapsed 8m 41s — ETA 36m 10s
+2026-11-28T08:56:12 PROGRESS Optimizing — 978/5,000 iterations (19.6%) — 1.9 it/s — elapsed 8m 46s — ETA 36m 03s
+2026-11-28T08:56:18 PROGRESS Optimizing — 988/5,000 iterations (19.8%) — 1.9 it/s — elapsed 8m 51s — ETA 35m 58s
+2026-11-28T08:56:23 PROGRESS Optimizing — 998/5,000 iterations (20.0%) — 1.9 it/s — elapsed 8m 57s — ETA 35m 52s
+2026-11-28T08:56:26 step 1000: loss = 33.0, umbilicus = 0.0, sym_dirichlet = 5.5, dense_spacing = 8.2, dense_normals = 19.3, min_spacing = 0.0
+2026-11-28T08:56:28 PROGRESS Optimizing — 1,007/5,000 iterations (20.1%) — 1.9 it/s — elapsed 9m 02s — ETA 35m 49s
+2026-11-28T08:56:34 PROGRESS Optimizing — 1,017/5,000 iterations (20.3%) — 1.9 it/s — elapsed 9m 07s — ETA 35m 43s
+2026-11-28T08:56:39 PROGRESS Optimizing — 1,028/5,000 iterations (20.6%) — 1.9 it/s — elapsed 9m 13s — ETA 35m 35s
+2026-11-28T08:56:44 PROGRESS Optimizing — 1,038/5,000 iterations (20.8%) — 1.9 it/s — elapsed 9m 18s — ETA 35m 29s
+2026-11-28T08:56:50 PROGRESS Optimizing — 1,048/5,000 iterations (21.0%) — 1.9 it/s — elapsed 9m 23s — ETA 35m 24s
+2026-11-28T08:56:55 PROGRESS Optimizing — 1,058/5,000 iterations (21.2%) — 1.9 it/s — elapsed 9m 29s — ETA 35m 19s
+2026-11-28T08:57:01 PROGRESS Optimizing — 1,068/5,000 iterations (21.4%) — 1.9 it/s — elapsed 9m 34s — ETA 35m 14s
+2026-11-28T08:57:06 PROGRESS Optimizing — 1,078/5,000 iterations (21.6%) — 1.9 it/s — elapsed 9m 39s — ETA 35m 08s
+2026-11-28T08:57:11 PROGRESS Optimizing — 1,088/5,000 iterations (21.8%) — 1.9 it/s — elapsed 9m 45s — ETA 35m 03s
+2026-11-28T08:57:17 PROGRESS Optimizing — 1,098/5,000 iterations (22.0%) — 1.9 it/s — elapsed 9m 50s — ETA 34m 57s
+2026-11-28T08:57:22 PROGRESS Optimizing — 1,109/5,000 iterations (22.2%) — 1.9 it/s — elapsed 9m 56s — ETA 34m 50s
+2026-11-28T08:57:27 PROGRESS Optimizing — 1,120/5,000 iterations (22.4%) — 1.9 it/s — elapsed 10m 01s — ETA 34m 41s
+2026-11-28T08:57:32 PROGRESS Optimizing — 1,131/5,000 iterations (22.6%) — 1.9 it/s — elapsed 10m 06s — ETA 34m 33s
+2026-11-28T08:57:38 PROGRESS Optimizing — 1,141/5,000 iterations (22.8%) — 1.9 it/s — elapsed 10m 12s — ETA 34m 28s
+2026-11-28T08:57:43 PROGRESS Optimizing — 1,150/5,000 iterations (23.0%) — 1.9 it/s — elapsed 10m 17s — ETA 34m 24s
+2026-11-28T08:57:48 PROGRESS Optimizing — 1,160/5,000 iterations (23.2%) — 1.9 it/s — elapsed 10m 22s — ETA 34m 19s
+2026-11-28T08:57:54 PROGRESS Optimizing — 1,170/5,000 iterations (23.4%) — 1.9 it/s — elapsed 10m 27s — ETA 34m 13s
+2026-11-28T08:57:59 PROGRESS Optimizing — 1,180/5,000 iterations (23.6%) — 1.9 it/s — elapsed 10m 33s — ETA 34m 08s
+2026-11-28T08:58:04 PROGRESS Optimizing — 1,190/5,000 iterations (23.8%) — 1.9 it/s — elapsed 10m 38s — ETA 34m 02s
+2026-11-28T08:58:09 PROGRESS Optimizing — 1,200/5,000 iterations (24.0%) — 1.9 it/s — elapsed 10m 43s — ETA 33m 56s
+2026-11-28T08:58:10 step 1200: loss = 33.3, umbilicus = 0.0, sym_dirichlet = 5.3, dense_spacing = 8.3, dense_normals = 19.6, min_spacing = 0.0
+2026-11-28T08:58:15 PROGRESS Optimizing — 1,210/5,000 iterations (24.2%) — 1.9 it/s — elapsed 10m 48s — ETA 33m 51s
+2026-11-28T08:58:20 PROGRESS Optimizing — 1,220/5,000 iterations (24.4%) — 1.9 it/s — elapsed 10m 54s — ETA 33m 46s
+2026-11-28T08:58:26 PROGRESS Optimizing — 1,230/5,000 iterations (24.6%) — 1.9 it/s — elapsed 10m 59s — ETA 33m 40s
+2026-11-28T08:58:31 PROGRESS Optimizing — 1,240/5,000 iterations (24.8%) — 1.9 it/s — elapsed 11m 05s — ETA 33m 35s
+2026-11-28T08:58:36 PROGRESS Optimizing — 1,250/5,000 iterations (25.0%) — 1.9 it/s — elapsed 11m 10s — ETA 33m 29s
+2026-11-28T08:58:41 PROGRESS Optimizing — 1,260/5,000 iterations (25.2%) — 1.9 it/s — elapsed 11m 15s — ETA 33m 24s
+2026-11-28T08:58:47 PROGRESS Optimizing — 1,271/5,000 iterations (25.4%) — 1.9 it/s — elapsed 11m 20s — ETA 33m 15s
+2026-11-28T08:58:52 PROGRESS Optimizing — 1,282/5,000 iterations (25.6%) — 1.9 it/s — elapsed 11m 26s — ETA 33m 08s
+2026-11-28T08:58:57 PROGRESS Optimizing — 1,293/5,000 iterations (25.9%) — 1.9 it/s — elapsed 11m 31s — ETA 33m 01s
+2026-11-28T08:59:02 PROGRESS Optimizing — 1,304/5,000 iterations (26.1%) — 1.9 it/s — elapsed 11m 36s — ETA 32m 53s
+2026-11-28T08:59:08 PROGRESS Optimizing — 1,315/5,000 iterations (26.3%) — 1.9 it/s — elapsed 11m 42s — ETA 32m 46s
+2026-11-28T08:59:13 PROGRESS Optimizing — 1,325/5,000 iterations (26.5%) — 1.9 it/s — elapsed 11m 47s — ETA 32m 41s
+2026-11-28T08:59:18 PROGRESS Optimizing — 1,336/5,000 iterations (26.7%) — 1.9 it/s — elapsed 11m 52s — ETA 32m 33s
+2026-11-28T08:59:24 PROGRESS Optimizing — 1,347/5,000 iterations (26.9%) — 1.9 it/s — elapsed 11m 57s — ETA 32m 26s
+2026-11-28T08:59:29 PROGRESS Optimizing — 1,358/5,000 iterations (27.2%) — 1.9 it/s — elapsed 12m 03s — ETA 32m 18s
+2026-11-28T08:59:34 PROGRESS Optimizing — 1,369/5,000 iterations (27.4%) — 1.9 it/s — elapsed 12m 08s — ETA 32m 11s
+2026-11-28T08:59:40 PROGRESS Optimizing — 1,379/5,000 iterations (27.6%) — 1.9 it/s — elapsed 12m 13s — ETA 32m 06s
+2026-11-28T08:59:45 PROGRESS Optimizing — 1,388/5,000 iterations (27.8%) — 1.9 it/s — elapsed 12m 18s — ETA 32m 02s
+2026-11-28T08:59:50 PROGRESS Optimizing — 1,398/5,000 iterations (28.0%) — 1.9 it/s — elapsed 12m 24s — ETA 31m 56s
+2026-11-28T08:59:52 step 1400: loss = 31.1, umbilicus = 0.0, sym_dirichlet = 4.7, dense_spacing = 7.9, dense_normals = 18.4, min_spacing = 0.0
+2026-11-28T08:59:55 PROGRESS Optimizing — 1,408/5,000 iterations (28.2%) — 1.9 it/s — elapsed 12m 29s — ETA 31m 51s
+2026-11-28T09:00:01 PROGRESS Optimizing — 1,418/5,000 iterations (28.4%) — 1.9 it/s — elapsed 12m 34s — ETA 31m 45s
+2026-11-28T09:00:06 PROGRESS Optimizing — 1,428/5,000 iterations (28.6%) — 1.9 it/s — elapsed 12m 39s — ETA 31m 40s
+2026-11-28T09:00:11 PROGRESS Optimizing — 1,438/5,000 iterations (28.8%) — 1.9 it/s — elapsed 12m 45s — ETA 31m 35s
+2026-11-28T09:00:17 PROGRESS Optimizing — 1,448/5,000 iterations (29.0%) — 1.9 it/s — elapsed 12m 50s — ETA 31m 30s
+2026-11-28T09:00:22 PROGRESS Optimizing — 1,457/5,000 iterations (29.1%) — 1.9 it/s — elapsed 12m 55s — ETA 31m 26s
+2026-11-28T09:00:27 PROGRESS Optimizing — 1,466/5,000 iterations (29.3%) — 1.9 it/s — elapsed 13m 01s — ETA 31m 22s
+2026-11-28T09:00:32 PROGRESS Optimizing — 1,476/5,000 iterations (29.5%) — 1.9 it/s — elapsed 13m 06s — ETA 31m 17s
+2026-11-28T09:00:38 PROGRESS Optimizing — 1,486/5,000 iterations (29.7%) — 1.9 it/s — elapsed 13m 11s — ETA 31m 11s
+2026-11-28T09:00:43 PROGRESS Optimizing — 1,496/5,000 iterations (29.9%) — 1.9 it/s — elapsed 13m 17s — ETA 31m 06s
+2026-11-28T09:00:49 PROGRESS Optimizing — 1,506/5,000 iterations (30.1%) — 1.9 it/s — elapsed 13m 22s — ETA 31m 01s
+2026-11-28T09:00:54 PROGRESS Optimizing — 1,516/5,000 iterations (30.3%) — 1.9 it/s — elapsed 13m 27s — ETA 30m 56s
+2026-11-28T09:00:59 PROGRESS Optimizing — 1,526/5,000 iterations (30.5%) — 1.9 it/s — elapsed 13m 33s — ETA 30m 50s
+2026-11-28T09:01:05 PROGRESS Optimizing — 1,537/5,000 iterations (30.7%) — 1.9 it/s — elapsed 13m 38s — ETA 30m 43s
+2026-11-28T09:01:10 PROGRESS Optimizing — 1,547/5,000 iterations (30.9%) — 1.9 it/s — elapsed 13m 44s — ETA 30m 38s
+2026-11-28T09:01:15 PROGRESS Optimizing — 1,556/5,000 iterations (31.1%) — 1.9 it/s — elapsed 13m 49s — ETA 30m 34s
+2026-11-28T09:01:20 PROGRESS Optimizing — 1,565/5,000 iterations (31.3%) — 1.9 it/s — elapsed 13m 54s — ETA 30m 30s
+2026-11-28T09:01:26 PROGRESS Optimizing — 1,574/5,000 iterations (31.5%) — 1.9 it/s — elapsed 13m 59s — ETA 30m 27s
+2026-11-28T09:01:31 PROGRESS Optimizing — 1,583/5,000 iterations (31.7%) — 1.9 it/s — elapsed 14m 04s — ETA 30m 23s
+2026-11-28T09:01:36 PROGRESS Optimizing — 1,592/5,000 iterations (31.8%) — 1.9 it/s — elapsed 14m 10s — ETA 30m 19s
+2026-11-28T09:01:41 PROGRESS Optimizing — 1,601/5,000 iterations (32.0%) — 1.9 it/s — elapsed 14m 15s — ETA 30m 15s
+2026-11-28T09:01:41 step 1600: loss = 29.6, umbilicus = 0.0, sym_dirichlet = 4.3, dense_spacing = 8.0, dense_normals = 17.3, min_spacing = 0.0
+2026-11-28T09:01:46 PROGRESS Optimizing — 1,610/5,000 iterations (32.2%) — 1.9 it/s — elapsed 14m 20s — ETA 30m 10s
+2026-11-28T09:01:52 PROGRESS Optimizing — 1,619/5,000 iterations (32.4%) — 1.9 it/s — elapsed 14m 25s — ETA 30m 07s
+2026-11-28T09:01:57 PROGRESS Optimizing — 1,628/5,000 iterations (32.6%) — 1.9 it/s — elapsed 14m 31s — ETA 30m 03s
+2026-11-28T09:02:02 PROGRESS Optimizing — 1,638/5,000 iterations (32.8%) — 1.9 it/s — elapsed 14m 36s — ETA 29m 58s
+2026-11-28T09:02:08 PROGRESS Optimizing — 1,648/5,000 iterations (33.0%) — 1.9 it/s — elapsed 14m 41s — ETA 29m 53s
+2026-11-28T09:02:13 PROGRESS Optimizing — 1,658/5,000 iterations (33.2%) — 1.9 it/s — elapsed 14m 47s — ETA 29m 48s
+2026-11-28T09:02:18 PROGRESS Optimizing — 1,667/5,000 iterations (33.3%) — 1.9 it/s — elapsed 14m 52s — ETA 29m 43s
+2026-11-28T09:02:24 PROGRESS Optimizing — 1,677/5,000 iterations (33.5%) — 1.9 it/s — elapsed 14m 57s — ETA 29m 38s
+2026-11-28T09:02:29 PROGRESS Optimizing — 1,686/5,000 iterations (33.7%) — 1.9 it/s — elapsed 15m 03s — ETA 29m 34s
+2026-11-28T09:02:34 PROGRESS Optimizing — 1,695/5,000 iterations (33.9%) — 1.9 it/s — elapsed 15m 08s — ETA 29m 30s
+2026-11-28T09:02:39 PROGRESS Optimizing — 1,704/5,000 iterations (34.1%) — 1.9 it/s — elapsed 15m 13s — ETA 29m 26s
+2026-11-28T09:02:44 PROGRESS Optimizing — 1,713/5,000 iterations (34.3%) — 1.9 it/s — elapsed 15m 18s — ETA 29m 21s
+2026-11-28T09:02:50 PROGRESS Optimizing — 1,722/5,000 iterations (34.4%) — 1.9 it/s — elapsed 15m 23s — ETA 29m 17s
+2026-11-28T09:02:55 PROGRESS Optimizing — 1,731/5,000 iterations (34.6%) — 1.9 it/s — elapsed 15m 28s — ETA 29m 13s
+2026-11-28T09:03:00 PROGRESS Optimizing — 1,740/5,000 iterations (34.8%) — 1.9 it/s — elapsed 15m 34s — ETA 29m 09s
+2026-11-28T09:03:05 PROGRESS Optimizing — 1,749/5,000 iterations (35.0%) — 1.9 it/s — elapsed 15m 39s — ETA 29m 05s
+2026-11-28T09:03:10 PROGRESS Optimizing — 1,758/5,000 iterations (35.2%) — 1.9 it/s — elapsed 15m 44s — ETA 29m 01s
+2026-11-28T09:03:15 PROGRESS Optimizing — 1,768/5,000 iterations (35.4%) — 1.9 it/s — elapsed 15m 49s — ETA 28m 55s
+2026-11-28T09:03:20 PROGRESS Optimizing — 1,778/5,000 iterations (35.6%) — 1.9 it/s — elapsed 15m 54s — ETA 28m 49s
+2026-11-28T09:03:26 PROGRESS Optimizing — 1,788/5,000 iterations (35.8%) — 1.9 it/s — elapsed 16m 00s — ETA 28m 44s
+2026-11-28T09:03:31 PROGRESS Optimizing — 1,797/5,000 iterations (35.9%) — 1.9 it/s — elapsed 16m 05s — ETA 28m 40s
+2026-11-28T09:03:33 step 1800: loss = 28.7, umbilicus = 0.0, sym_dirichlet = 4.4, dense_spacing = 8.1, dense_normals = 16.1, min_spacing = 0.0
+2026-11-28T09:03:37 PROGRESS Optimizing — 1,808/5,000 iterations (36.2%) — 1.9 it/s — elapsed 16m 10s — ETA 28m 33s
+2026-11-28T09:03:42 PROGRESS Optimizing — 1,819/5,000 iterations (36.4%) — 1.9 it/s — elapsed 16m 16s — ETA 28m 26s
+2026-11-28T09:03:48 PROGRESS Optimizing — 1,830/5,000 iterations (36.6%) — 1.9 it/s — elapsed 16m 21s — ETA 28m 20s
+2026-11-28T09:03:53 PROGRESS Optimizing — 1,840/5,000 iterations (36.8%) — 1.9 it/s — elapsed 16m 26s — ETA 28m 14s
+2026-11-28T09:03:58 PROGRESS Optimizing — 1,851/5,000 iterations (37.0%) — 1.9 it/s — elapsed 16m 32s — ETA 28m 07s
+2026-11-28T09:04:03 PROGRESS Optimizing — 1,862/5,000 iterations (37.2%) — 1.9 it/s — elapsed 16m 37s — ETA 28m 00s
+2026-11-28T09:04:09 PROGRESS Optimizing — 1,872/5,000 iterations (37.4%) — 1.9 it/s — elapsed 16m 42s — ETA 27m 55s
+2026-11-28T09:04:14 PROGRESS Optimizing — 1,883/5,000 iterations (37.7%) — 1.9 it/s — elapsed 16m 48s — ETA 27m 48s
+2026-11-28T09:04:19 PROGRESS Optimizing — 1,894/5,000 iterations (37.9%) — 1.9 it/s — elapsed 16m 53s — ETA 27m 41s
+2026-11-28T09:04:25 PROGRESS Optimizing — 1,904/5,000 iterations (38.1%) — 1.9 it/s — elapsed 16m 58s — ETA 27m 36s
+2026-11-28T09:04:30 PROGRESS Optimizing — 1,914/5,000 iterations (38.3%) — 1.9 it/s — elapsed 17m 04s — ETA 27m 30s
+2026-11-28T09:04:35 PROGRESS Optimizing — 1,924/5,000 iterations (38.5%) — 1.9 it/s — elapsed 17m 09s — ETA 27m 25s
+2026-11-28T09:04:41 PROGRESS Optimizing — 1,934/5,000 iterations (38.7%) — 1.9 it/s — elapsed 17m 15s — ETA 27m 20s
+2026-11-28T09:04:46 PROGRESS Optimizing — 1,943/5,000 iterations (38.9%) — 1.9 it/s — elapsed 17m 20s — ETA 27m 16s
+2026-11-28T09:04:51 PROGRESS Optimizing — 1,953/5,000 iterations (39.1%) — 1.9 it/s — elapsed 17m 25s — ETA 27m 10s
+2026-11-28T09:04:56 PROGRESS Optimizing — 1,963/5,000 iterations (39.3%) — 1.9 it/s — elapsed 17m 30s — ETA 27m 05s
+2026-11-28T09:05:02 PROGRESS Optimizing — 1,973/5,000 iterations (39.5%) — 1.9 it/s — elapsed 17m 35s — ETA 26m 59s
+2026-11-28T09:05:07 PROGRESS Optimizing — 1,984/5,000 iterations (39.7%) — 1.9 it/s — elapsed 17m 41s — ETA 26m 53s
+2026-11-28T09:05:12 PROGRESS Optimizing — 1,994/5,000 iterations (39.9%) — 1.9 it/s — elapsed 17m 46s — ETA 26m 47s
+2026-11-28T09:05:17 step 2000: loss = 28.3, umbilicus = 0.0, sym_dirichlet = 4.2, dense_spacing = 7.7, dense_normals = 16.4, min_spacing = 0.0
+2026-11-28T09:05:17 PROGRESS Optimizing — 2,002/5,000 iterations (40.0%) — 1.9 it/s — elapsed 17m 51s — ETA 26m 44s
+2026-11-28T09:05:23 PROGRESS Optimizing — 2,013/5,000 iterations (40.3%) — 1.9 it/s — elapsed 17m 56s — ETA 26m 37s
+2026-11-28T09:05:28 PROGRESS Optimizing — 2,023/5,000 iterations (40.5%) — 1.9 it/s — elapsed 18m 01s — ETA 26m 31s
+2026-11-28T09:05:33 PROGRESS Optimizing — 2,034/5,000 iterations (40.7%) — 1.9 it/s — elapsed 18m 07s — ETA 26m 25s
+2026-11-28T09:05:38 PROGRESS Optimizing — 2,044/5,000 iterations (40.9%) — 1.9 it/s — elapsed 18m 12s — ETA 26m 19s
+2026-11-28T09:05:44 PROGRESS Optimizing — 2,054/5,000 iterations (41.1%) — 1.9 it/s — elapsed 18m 17s — ETA 26m 14s
+2026-11-28T09:05:49 PROGRESS Optimizing — 2,064/5,000 iterations (41.3%) — 1.9 it/s — elapsed 18m 23s — ETA 26m 08s
+2026-11-28T09:05:54 PROGRESS Optimizing — 2,075/5,000 iterations (41.5%) — 1.9 it/s — elapsed 18m 28s — ETA 26m 02s
+2026-11-28T09:06:00 PROGRESS Optimizing — 2,086/5,000 iterations (41.7%) — 1.9 it/s — elapsed 18m 33s — ETA 25m 55s
+2026-11-28T09:06:05 PROGRESS Optimizing — 2,096/5,000 iterations (41.9%) — 1.9 it/s — elapsed 18m 39s — ETA 25m 50s
+2026-11-28T09:06:11 PROGRESS Optimizing — 2,106/5,000 iterations (42.1%) — 1.9 it/s — elapsed 18m 44s — ETA 25m 45s
+2026-11-28T09:06:16 PROGRESS Optimizing — 2,116/5,000 iterations (42.3%) — 1.9 it/s — elapsed 18m 50s — ETA 25m 40s
+2026-11-28T09:06:21 PROGRESS Optimizing — 2,126/5,000 iterations (42.5%) — 1.9 it/s — elapsed 18m 55s — ETA 25m 34s
+2026-11-28T09:06:27 PROGRESS Optimizing — 2,136/5,000 iterations (42.7%) — 1.9 it/s — elapsed 19m 00s — ETA 25m 29s
+2026-11-28T09:06:32 PROGRESS Optimizing — 2,146/5,000 iterations (42.9%) — 1.9 it/s — elapsed 19m 06s — ETA 25m 24s
+2026-11-28T09:06:38 PROGRESS Optimizing — 2,156/5,000 iterations (43.1%) — 1.9 it/s — elapsed 19m 11s — ETA 25m 19s
+2026-11-28T09:06:43 PROGRESS Optimizing — 2,165/5,000 iterations (43.3%) — 1.9 it/s — elapsed 19m 16s — ETA 25m 14s
+2026-11-28T09:06:48 PROGRESS Optimizing — 2,175/5,000 iterations (43.5%) — 1.9 it/s — elapsed 19m 22s — ETA 25m 09s
+2026-11-28T09:06:54 PROGRESS Optimizing — 2,185/5,000 iterations (43.7%) — 1.9 it/s — elapsed 19m 27s — ETA 25m 04s
+2026-11-28T09:06:59 PROGRESS Optimizing — 2,195/5,000 iterations (43.9%) — 1.9 it/s — elapsed 19m 33s — ETA 24m 59s
+2026-11-28T09:07:02 step 2200: loss = 29.0, umbilicus = 0.0, sym_dirichlet = 4.5, dense_spacing = 7.9, dense_normals = 16.6, min_spacing = 0.0
+2026-11-28T09:07:04 PROGRESS Optimizing — 2,205/5,000 iterations (44.1%) — 1.9 it/s — elapsed 19m 38s — ETA 24m 53s
+2026-11-28T09:07:09 PROGRESS Optimizing — 2,216/5,000 iterations (44.3%) — 1.9 it/s — elapsed 19m 43s — ETA 24m 46s
+2026-11-28T09:07:15 PROGRESS Optimizing — 2,227/5,000 iterations (44.5%) — 1.9 it/s — elapsed 19m 48s — ETA 24m 40s
+2026-11-28T09:07:20 PROGRESS Optimizing — 2,237/5,000 iterations (44.7%) — 1.9 it/s — elapsed 19m 54s — ETA 24m 34s
+2026-11-28T09:07:25 PROGRESS Optimizing — 2,247/5,000 iterations (44.9%) — 1.9 it/s — elapsed 19m 59s — ETA 24m 29s
+2026-11-28T09:07:31 PROGRESS Optimizing — 2,257/5,000 iterations (45.1%) — 1.9 it/s — elapsed 20m 04s — ETA 24m 24s
+2026-11-28T09:07:36 PROGRESS Optimizing — 2,268/5,000 iterations (45.4%) — 1.9 it/s — elapsed 20m 10s — ETA 24m 17s
+2026-11-28T09:07:41 PROGRESS Optimizing — 2,277/5,000 iterations (45.5%) — 1.9 it/s — elapsed 20m 15s — ETA 24m 13s
+2026-11-28T09:07:47 PROGRESS Optimizing — 2,286/5,000 iterations (45.7%) — 1.9 it/s — elapsed 20m 20s — ETA 24m 09s
+2026-11-28T09:07:52 PROGRESS Optimizing — 2,296/5,000 iterations (45.9%) — 1.9 it/s — elapsed 20m 25s — ETA 24m 03s
+2026-11-28T09:07:57 PROGRESS Optimizing — 2,307/5,000 iterations (46.1%) — 1.9 it/s — elapsed 20m 31s — ETA 23m 57s
+2026-11-28T09:08:03 PROGRESS Optimizing — 2,317/5,000 iterations (46.3%) — 1.9 it/s — elapsed 20m 36s — ETA 23m 52s
+2026-11-28T09:08:08 PROGRESS Optimizing — 2,326/5,000 iterations (46.5%) — 1.9 it/s — elapsed 20m 42s — ETA 23m 47s
+2026-11-28T09:08:13 PROGRESS Optimizing — 2,335/5,000 iterations (46.7%) — 1.9 it/s — elapsed 20m 47s — ETA 23m 43s
+2026-11-28T09:08:18 PROGRESS Optimizing — 2,345/5,000 iterations (46.9%) — 1.9 it/s — elapsed 20m 52s — ETA 23m 38s
+2026-11-28T09:08:24 PROGRESS Optimizing — 2,355/5,000 iterations (47.1%) — 1.9 it/s — elapsed 20m 57s — ETA 23m 32s
+2026-11-28T09:08:29 PROGRESS Optimizing — 2,365/5,000 iterations (47.3%) — 1.9 it/s — elapsed 21m 03s — ETA 23m 27s
+2026-11-28T09:08:34 PROGRESS Optimizing — 2,375/5,000 iterations (47.5%) — 1.9 it/s — elapsed 21m 08s — ETA 23m 21s
+2026-11-28T09:08:40 PROGRESS Optimizing — 2,385/5,000 iterations (47.7%) — 1.9 it/s — elapsed 21m 13s — ETA 23m 16s
+2026-11-28T09:08:45 PROGRESS Optimizing — 2,394/5,000 iterations (47.9%) — 1.9 it/s — elapsed 21m 18s — ETA 23m 11s
+2026-11-28T09:08:48 step 2400: loss = 29.9, umbilicus = 0.0, sym_dirichlet = 5.9, dense_spacing = 7.9, dense_normals = 16.1, min_spacing = 0.0
+2026-11-28T09:08:50 PROGRESS Optimizing — 2,403/5,000 iterations (48.1%) — 1.9 it/s — elapsed 21m 23s — ETA 23m 07s
+2026-11-28T09:08:55 PROGRESS Optimizing — 2,413/5,000 iterations (48.3%) — 1.9 it/s — elapsed 21m 29s — ETA 23m 02s
+2026-11-28T09:09:00 PROGRESS Optimizing — 2,422/5,000 iterations (48.4%) — 1.9 it/s — elapsed 21m 34s — ETA 22m 57s
+2026-11-28T09:09:05 PROGRESS Optimizing — 2,431/5,000 iterations (48.6%) — 1.9 it/s — elapsed 21m 39s — ETA 22m 53s
+2026-11-28T09:09:10 PROGRESS Optimizing — 2,440/5,000 iterations (48.8%) — 1.9 it/s — elapsed 21m 44s — ETA 22m 48s
+2026-11-28T09:09:16 PROGRESS Optimizing — 2,450/5,000 iterations (49.0%) — 1.9 it/s — elapsed 21m 49s — ETA 22m 43s
+2026-11-28T09:09:21 PROGRESS Optimizing — 2,460/5,000 iterations (49.2%) — 1.9 it/s — elapsed 21m 55s — ETA 22m 37s
+2026-11-28T09:09:26 PROGRESS Optimizing — 2,470/5,000 iterations (49.4%) — 1.9 it/s — elapsed 22m 00s — ETA 22m 32s
+2026-11-28T09:09:32 PROGRESS Optimizing — 2,481/5,000 iterations (49.6%) — 1.9 it/s — elapsed 22m 05s — ETA 22m 26s
+2026-11-28T09:09:37 PROGRESS Optimizing — 2,492/5,000 iterations (49.8%) — 1.9 it/s — elapsed 22m 11s — ETA 22m 19s
+2026-11-28T09:09:42 PROGRESS Optimizing — 2,503/5,000 iterations (50.1%) — 1.9 it/s — elapsed 22m 16s — ETA 22m 13s
+2026-11-28T09:09:48 PROGRESS Optimizing — 2,514/5,000 iterations (50.3%) — 1.9 it/s — elapsed 22m 21s — ETA 22m 07s
+2026-11-28T09:09:53 PROGRESS Optimizing — 2,525/5,000 iterations (50.5%) — 1.9 it/s — elapsed 22m 27s — ETA 22m 00s
+2026-11-28T09:09:58 PROGRESS Optimizing — 2,536/5,000 iterations (50.7%) — 1.9 it/s — elapsed 22m 32s — ETA 21m 53s
+2026-11-28T09:10:03 PROGRESS Optimizing — 2,547/5,000 iterations (50.9%) — 1.9 it/s — elapsed 22m 37s — ETA 21m 47s
+2026-11-28T09:10:09 PROGRESS Optimizing — 2,558/5,000 iterations (51.2%) — 1.9 it/s — elapsed 22m 42s — ETA 21m 41s
+2026-11-28T09:10:14 PROGRESS Optimizing — 2,569/5,000 iterations (51.4%) — 1.9 it/s — elapsed 22m 48s — ETA 21m 34s
+2026-11-28T09:10:19 PROGRESS Optimizing — 2,580/5,000 iterations (51.6%) — 1.9 it/s — elapsed 22m 53s — ETA 21m 28s
+2026-11-28T09:10:25 PROGRESS Optimizing — 2,590/5,000 iterations (51.8%) — 1.9 it/s — elapsed 22m 59s — ETA 21m 23s
+2026-11-28T09:10:30 PROGRESS Optimizing — 2,599/5,000 iterations (52.0%) — 1.9 it/s — elapsed 23m 04s — ETA 21m 18s
+2026-11-28T09:10:31 step 2600: loss = 29.7, umbilicus = 0.0, sym_dirichlet = 5.6, dense_spacing = 7.7, dense_normals = 16.4, min_spacing = 0.0
+2026-11-28T09:10:35 PROGRESS Optimizing — 2,609/5,000 iterations (52.2%) — 1.9 it/s — elapsed 23m 09s — ETA 21m 13s
+2026-11-28T09:10:41 PROGRESS Optimizing — 2,619/5,000 iterations (52.4%) — 1.9 it/s — elapsed 23m 14s — ETA 21m 08s
+2026-11-28T09:10:46 PROGRESS Optimizing — 2,629/5,000 iterations (52.6%) — 1.9 it/s — elapsed 23m 20s — ETA 21m 02s
+2026-11-28T09:10:52 PROGRESS Optimizing — 2,639/5,000 iterations (52.8%) — 1.9 it/s — elapsed 23m 25s — ETA 20m 57s
+2026-11-28T09:10:57 PROGRESS Optimizing — 2,649/5,000 iterations (53.0%) — 1.9 it/s — elapsed 23m 30s — ETA 20m 52s
+2026-11-28T09:11:02 PROGRESS Optimizing — 2,660/5,000 iterations (53.2%) — 1.9 it/s — elapsed 23m 36s — ETA 20m 45s
+2026-11-28T09:11:07 PROGRESS Optimizing — 2,671/5,000 iterations (53.4%) — 1.9 it/s — elapsed 23m 41s — ETA 20m 39s
+2026-11-28T09:11:13 PROGRESS Optimizing — 2,683/5,000 iterations (53.7%) — 1.9 it/s — elapsed 23m 46s — ETA 20m 32s
+2026-11-28T09:11:18 PROGRESS Optimizing — 2,694/5,000 iterations (53.9%) — 1.9 it/s — elapsed 23m 52s — ETA 20m 25s
+2026-11-28T09:11:23 PROGRESS Optimizing — 2,705/5,000 iterations (54.1%) — 1.9 it/s — elapsed 23m 57s — ETA 20m 19s
+2026-11-28T09:11:28 PROGRESS Optimizing — 2,716/5,000 iterations (54.3%) — 1.9 it/s — elapsed 24m 02s — ETA 20m 13s
+2026-11-28T09:11:33 PROGRESS Optimizing — 2,726/5,000 iterations (54.5%) — 1.9 it/s — elapsed 24m 07s — ETA 20m 07s
+2026-11-28T09:11:39 PROGRESS Optimizing — 2,736/5,000 iterations (54.7%) — 1.9 it/s — elapsed 24m 12s — ETA 20m 02s
+2026-11-28T09:11:44 PROGRESS Optimizing — 2,747/5,000 iterations (54.9%) — 1.9 it/s — elapsed 24m 17s — ETA 19m 55s
+2026-11-28T09:11:49 PROGRESS Optimizing — 2,757/5,000 iterations (55.1%) — 1.9 it/s — elapsed 24m 23s — ETA 19m 50s
+2026-11-28T09:11:55 PROGRESS Optimizing — 2,767/5,000 iterations (55.3%) — 1.9 it/s — elapsed 24m 28s — ETA 19m 45s
+2026-11-28T09:12:00 PROGRESS Optimizing — 2,776/5,000 iterations (55.5%) — 1.9 it/s — elapsed 24m 33s — ETA 19m 40s
+2026-11-28T09:12:05 PROGRESS Optimizing — 2,786/5,000 iterations (55.7%) — 1.9 it/s — elapsed 24m 39s — ETA 19m 35s
+2026-11-28T09:12:11 PROGRESS Optimizing — 2,796/5,000 iterations (55.9%) — 1.9 it/s — elapsed 24m 44s — ETA 19m 30s
+2026-11-28T09:12:13 step 2800: loss = 27.6, umbilicus = 0.0, sym_dirichlet = 4.6, dense_spacing = 7.7, dense_normals = 15.2, min_spacing = 0.0
+2026-11-28T09:12:16 PROGRESS Optimizing — 2,807/5,000 iterations (56.1%) — 1.9 it/s — elapsed 24m 50s — ETA 19m 24s
+2026-11-28T09:12:21 PROGRESS Optimizing — 2,818/5,000 iterations (56.4%) — 1.9 it/s — elapsed 24m 55s — ETA 19m 18s
+2026-11-28T09:12:27 PROGRESS Optimizing — 2,829/5,000 iterations (56.6%) — 1.9 it/s — elapsed 25m 00s — ETA 19m 11s
+2026-11-28T09:12:32 PROGRESS Optimizing — 2,839/5,000 iterations (56.8%) — 1.9 it/s — elapsed 25m 05s — ETA 19m 06s
+2026-11-28T09:12:37 PROGRESS Optimizing — 2,850/5,000 iterations (57.0%) — 1.9 it/s — elapsed 25m 11s — ETA 19m 00s
+2026-11-28T09:12:42 PROGRESS Optimizing — 2,860/5,000 iterations (57.2%) — 1.9 it/s — elapsed 25m 16s — ETA 18m 54s
+2026-11-28T09:12:48 PROGRESS Optimizing — 2,871/5,000 iterations (57.4%) — 1.9 it/s — elapsed 25m 21s — ETA 18m 48s
+2026-11-28T09:12:53 PROGRESS Optimizing — 2,881/5,000 iterations (57.6%) — 1.9 it/s — elapsed 25m 27s — ETA 18m 43s
+2026-11-28T09:12:58 PROGRESS Optimizing — 2,891/5,000 iterations (57.8%) — 1.9 it/s — elapsed 25m 32s — ETA 18m 38s
+2026-11-28T09:13:04 PROGRESS Optimizing — 2,901/5,000 iterations (58.0%) — 1.9 it/s — elapsed 25m 37s — ETA 18m 32s
+2026-11-28T09:13:09 PROGRESS Optimizing — 2,911/5,000 iterations (58.2%) — 1.9 it/s — elapsed 25m 43s — ETA 18m 27s
+2026-11-28T09:13:14 PROGRESS Optimizing — 2,921/5,000 iterations (58.4%) — 1.9 it/s — elapsed 25m 48s — ETA 18m 22s
+2026-11-28T09:13:20 PROGRESS Optimizing — 2,931/5,000 iterations (58.6%) — 1.9 it/s — elapsed 25m 54s — ETA 18m 17s
+2026-11-28T09:13:26 PROGRESS Optimizing — 2,941/5,000 iterations (58.8%) — 1.9 it/s — elapsed 25m 59s — ETA 18m 12s
+2026-11-28T09:13:31 PROGRESS Optimizing — 2,951/5,000 iterations (59.0%) — 1.9 it/s — elapsed 26m 04s — ETA 18m 06s
+2026-11-28T09:13:36 PROGRESS Optimizing — 2,961/5,000 iterations (59.2%) — 1.9 it/s — elapsed 26m 10s — ETA 18m 01s
+2026-11-28T09:13:42 PROGRESS Optimizing — 2,971/5,000 iterations (59.4%) — 1.9 it/s — elapsed 26m 15s — ETA 17m 56s
+2026-11-28T09:13:47 PROGRESS Optimizing — 2,981/5,000 iterations (59.6%) — 1.9 it/s — elapsed 26m 21s — ETA 17m 51s
+2026-11-28T09:13:53 PROGRESS Optimizing — 2,991/5,000 iterations (59.8%) — 1.9 it/s — elapsed 26m 26s — ETA 17m 45s
+2026-11-28T09:13:59 PROGRESS Optimizing — 3,001/5,000 iterations (60.0%) — 1.9 it/s — elapsed 26m 33s — ETA 17m 41s
+2026-11-28T09:13:59 step 3000: loss = 27.5, umbilicus = 0.0, sym_dirichlet = 4.1, dense_spacing = 7.8, dense_normals = 15.6, min_spacing = 0.0
+2026-11-28T09:14:04 PROGRESS Optimizing — 3,012/5,000 iterations (60.2%) — 1.9 it/s — elapsed 26m 38s — ETA 17m 35s
+2026-11-28T09:14:10 PROGRESS Optimizing — 3,022/5,000 iterations (60.4%) — 1.9 it/s — elapsed 26m 43s — ETA 17m 29s
+2026-11-28T09:14:15 PROGRESS Optimizing — 3,033/5,000 iterations (60.7%) — 1.9 it/s — elapsed 26m 48s — ETA 17m 23s
+2026-11-28T09:14:20 PROGRESS Optimizing — 3,044/5,000 iterations (60.9%) — 1.9 it/s — elapsed 26m 54s — ETA 17m 17s
+2026-11-28T09:14:25 PROGRESS Optimizing — 3,054/5,000 iterations (61.1%) — 1.9 it/s — elapsed 26m 59s — ETA 17m 12s
+2026-11-28T09:14:31 PROGRESS Optimizing — 3,064/5,000 iterations (61.3%) — 1.9 it/s — elapsed 27m 05s — ETA 17m 07s
+2026-11-28T09:14:36 PROGRESS Optimizing — 3,074/5,000 iterations (61.5%) — 1.9 it/s — elapsed 27m 10s — ETA 17m 01s
+2026-11-28T09:14:41 PROGRESS Optimizing — 3,083/5,000 iterations (61.7%) — 1.9 it/s — elapsed 27m 15s — ETA 16m 57s
+2026-11-28T09:14:47 PROGRESS Optimizing — 3,092/5,000 iterations (61.8%) — 1.9 it/s — elapsed 27m 20s — ETA 16m 52s
+2026-11-28T09:14:52 PROGRESS Optimizing — 3,102/5,000 iterations (62.0%) — 1.9 it/s — elapsed 27m 26s — ETA 16m 47s
+2026-11-28T09:14:57 PROGRESS Optimizing — 3,112/5,000 iterations (62.2%) — 1.9 it/s — elapsed 27m 31s — ETA 16m 42s
+2026-11-28T09:15:03 PROGRESS Optimizing — 3,122/5,000 iterations (62.4%) — 1.9 it/s — elapsed 27m 36s — ETA 16m 36s
+2026-11-28T09:15:08 PROGRESS Optimizing — 3,132/5,000 iterations (62.6%) — 1.9 it/s — elapsed 27m 42s — ETA 16m 31s
+2026-11-28T09:15:13 PROGRESS Optimizing — 3,141/5,000 iterations (62.8%) — 1.9 it/s — elapsed 27m 47s — ETA 16m 26s
+2026-11-28T09:15:19 PROGRESS Optimizing — 3,151/5,000 iterations (63.0%) — 1.9 it/s — elapsed 27m 52s — ETA 16m 21s
+2026-11-28T09:15:24 PROGRESS Optimizing — 3,161/5,000 iterations (63.2%) — 1.9 it/s — elapsed 27m 58s — ETA 16m 16s
+2026-11-28T09:15:29 PROGRESS Optimizing — 3,171/5,000 iterations (63.4%) — 1.9 it/s — elapsed 28m 03s — ETA 16m 11s
+2026-11-28T09:15:35 PROGRESS Optimizing — 3,181/5,000 iterations (63.6%) — 1.9 it/s — elapsed 28m 08s — ETA 16m 06s
+2026-11-28T09:15:40 PROGRESS Optimizing — 3,192/5,000 iterations (63.8%) — 1.9 it/s — elapsed 28m 14s — ETA 15m 59s
+2026-11-28T09:15:45 step 3200: loss = 27.5, umbilicus = 0.0, sym_dirichlet = 4.9, dense_spacing = 7.5, dense_normals = 15.0, min_spacing = 0.0
+2026-11-28T09:15:45 PROGRESS Optimizing — 3,202/5,000 iterations (64.0%) — 1.9 it/s — elapsed 28m 19s — ETA 15m 54s
+2026-11-28T09:15:50 PROGRESS Optimizing — 3,211/5,000 iterations (64.2%) — 1.9 it/s — elapsed 28m 24s — ETA 15m 49s
+2026-11-28T09:15:56 PROGRESS Optimizing — 3,221/5,000 iterations (64.4%) — 1.9 it/s — elapsed 28m 29s — ETA 15m 44s
+2026-11-28T09:16:01 PROGRESS Optimizing — 3,232/5,000 iterations (64.6%) — 1.9 it/s — elapsed 28m 34s — ETA 15m 38s
+2026-11-28T09:16:06 PROGRESS Optimizing — 3,242/5,000 iterations (64.8%) — 1.9 it/s — elapsed 28m 40s — ETA 15m 33s
+2026-11-28T09:16:11 PROGRESS Optimizing — 3,252/5,000 iterations (65.0%) — 1.9 it/s — elapsed 28m 45s — ETA 15m 27s
+2026-11-28T09:16:17 PROGRESS Optimizing — 3,263/5,000 iterations (65.3%) — 1.9 it/s — elapsed 28m 50s — ETA 15m 21s
+2026-11-28T09:16:22 PROGRESS Optimizing — 3,273/5,000 iterations (65.5%) — 1.9 it/s — elapsed 28m 55s — ETA 15m 16s
+2026-11-28T09:16:27 PROGRESS Optimizing — 3,283/5,000 iterations (65.7%) — 1.9 it/s — elapsed 29m 01s — ETA 15m 10s
+2026-11-28T09:16:33 PROGRESS Optimizing — 3,293/5,000 iterations (65.9%) — 1.9 it/s — elapsed 29m 06s — ETA 15m 05s
+2026-11-28T09:16:38 PROGRESS Optimizing — 3,303/5,000 iterations (66.1%) — 1.9 it/s — elapsed 29m 12s — ETA 15m 00s
+2026-11-28T09:16:43 PROGRESS Optimizing — 3,312/5,000 iterations (66.2%) — 1.9 it/s — elapsed 29m 17s — ETA 14m 55s
+2026-11-28T09:16:49 PROGRESS Optimizing — 3,322/5,000 iterations (66.4%) — 1.9 it/s — elapsed 29m 22s — ETA 14m 50s
+2026-11-28T09:16:54 PROGRESS Optimizing — 3,332/5,000 iterations (66.6%) — 1.9 it/s — elapsed 29m 28s — ETA 14m 45s
+2026-11-28T09:16:59 PROGRESS Optimizing — 3,342/5,000 iterations (66.8%) — 1.9 it/s — elapsed 29m 33s — ETA 14m 40s
+2026-11-28T09:17:05 PROGRESS Optimizing — 3,351/5,000 iterations (67.0%) — 1.9 it/s — elapsed 29m 38s — ETA 14m 35s
+2026-11-28T09:17:10 PROGRESS Optimizing — 3,361/5,000 iterations (67.2%) — 1.9 it/s — elapsed 29m 44s — ETA 14m 30s
+2026-11-28T09:17:15 PROGRESS Optimizing — 3,372/5,000 iterations (67.4%) — 1.9 it/s — elapsed 29m 49s — ETA 14m 24s
+2026-11-28T09:17:21 PROGRESS Optimizing — 3,382/5,000 iterations (67.6%) — 1.9 it/s — elapsed 29m 54s — ETA 14m 18s
+2026-11-28T09:17:26 PROGRESS Optimizing — 3,392/5,000 iterations (67.8%) — 1.9 it/s — elapsed 29m 59s — ETA 14m 13s
+2026-11-28T09:17:30 step 3400: loss = 28.2, umbilicus = 0.0, sym_dirichlet = 5.5, dense_spacing = 7.8, dense_normals = 14.9, min_spacing = 0.0
+2026-11-28T09:17:31 PROGRESS Optimizing — 3,402/5,000 iterations (68.0%) — 1.9 it/s — elapsed 30m 05s — ETA 14m 08s
+2026-11-28T09:17:36 PROGRESS Optimizing — 3,412/5,000 iterations (68.2%) — 1.9 it/s — elapsed 30m 10s — ETA 14m 02s
+2026-11-28T09:17:42 PROGRESS Optimizing — 3,422/5,000 iterations (68.4%) — 1.9 it/s — elapsed 30m 16s — ETA 13m 57s
+2026-11-28T09:17:47 PROGRESS Optimizing — 3,431/5,000 iterations (68.6%) — 1.9 it/s — elapsed 30m 21s — ETA 13m 53s
+2026-11-28T09:17:52 PROGRESS Optimizing — 3,441/5,000 iterations (68.8%) — 1.9 it/s — elapsed 30m 26s — ETA 13m 47s
+2026-11-28T09:17:58 PROGRESS Optimizing — 3,450/5,000 iterations (69.0%) — 1.9 it/s — elapsed 30m 31s — ETA 13m 43s
+2026-11-28T09:18:03 PROGRESS Optimizing — 3,459/5,000 iterations (69.2%) — 1.9 it/s — elapsed 30m 36s — ETA 13m 38s
+2026-11-28T09:18:08 PROGRESS Optimizing — 3,469/5,000 iterations (69.4%) — 1.9 it/s — elapsed 30m 42s — ETA 13m 33s
+2026-11-28T09:18:13 PROGRESS Optimizing — 3,479/5,000 iterations (69.6%) — 1.9 it/s — elapsed 30m 47s — ETA 13m 28s
+2026-11-28T09:18:19 PROGRESS Optimizing — 3,489/5,000 iterations (69.8%) — 1.9 it/s — elapsed 30m 52s — ETA 13m 22s
+2026-11-28T09:18:24 PROGRESS Optimizing — 3,499/5,000 iterations (70.0%) — 1.9 it/s — elapsed 30m 58s — ETA 13m 17s
+2026-11-28T09:18:29 PROGRESS Optimizing — 3,510/5,000 iterations (70.2%) — 1.9 it/s — elapsed 31m 03s — ETA 13m 11s
+2026-11-28T09:18:35 PROGRESS Optimizing — 3,520/5,000 iterations (70.4%) — 1.9 it/s — elapsed 31m 08s — ETA 13m 06s
+2026-11-28T09:18:40 PROGRESS Optimizing — 3,530/5,000 iterations (70.6%) — 1.9 it/s — elapsed 31m 14s — ETA 13m 00s
+2026-11-28T09:18:46 PROGRESS Optimizing — 3,540/5,000 iterations (70.8%) — 1.9 it/s — elapsed 31m 19s — ETA 12m 55s
+2026-11-28T09:18:51 PROGRESS Optimizing — 3,550/5,000 iterations (71.0%) — 1.9 it/s — elapsed 31m 25s — ETA 12m 50s
+2026-11-28T09:18:57 PROGRESS Optimizing — 3,560/5,000 iterations (71.2%) — 1.9 it/s — elapsed 31m 30s — ETA 12m 45s
+2026-11-28T09:19:02 PROGRESS Optimizing — 3,569/5,000 iterations (71.4%) — 1.9 it/s — elapsed 31m 35s — ETA 12m 40s
+2026-11-28T09:19:07 PROGRESS Optimizing — 3,579/5,000 iterations (71.6%) — 1.9 it/s — elapsed 31m 40s — ETA 12m 35s
+2026-11-28T09:19:12 PROGRESS Optimizing — 3,590/5,000 iterations (71.8%) — 1.9 it/s — elapsed 31m 46s — ETA 12m 28s
+2026-11-28T09:19:17 PROGRESS Optimizing — 3,600/5,000 iterations (72.0%) — 1.9 it/s — elapsed 31m 51s — ETA 12m 23s
+2026-11-28T09:19:18 step 3600: loss = 26.4, umbilicus = 0.0, sym_dirichlet = 4.6, dense_spacing = 7.6, dense_normals = 14.3, min_spacing = 0.0
+2026-11-28T09:19:23 PROGRESS Optimizing — 3,610/5,000 iterations (72.2%) — 1.9 it/s — elapsed 31m 56s — ETA 12m 18s
+2026-11-28T09:19:28 PROGRESS Optimizing — 3,620/5,000 iterations (72.4%) — 1.9 it/s — elapsed 32m 02s — ETA 12m 13s
+2026-11-28T09:19:34 PROGRESS Optimizing — 3,630/5,000 iterations (72.6%) — 1.9 it/s — elapsed 32m 07s — ETA 12m 07s
+2026-11-28T09:19:39 PROGRESS Optimizing — 3,640/5,000 iterations (72.8%) — 1.9 it/s — elapsed 32m 13s — ETA 12m 02s
+2026-11-28T09:19:44 PROGRESS Optimizing — 3,650/5,000 iterations (73.0%) — 1.9 it/s — elapsed 32m 18s — ETA 11m 57s
+2026-11-28T09:19:50 PROGRESS Optimizing — 3,660/5,000 iterations (73.2%) — 1.9 it/s — elapsed 32m 23s — ETA 11m 51s
+2026-11-28T09:19:55 PROGRESS Optimizing — 3,670/5,000 iterations (73.4%) — 1.9 it/s — elapsed 32m 29s — ETA 11m 46s
+2026-11-28T09:20:00 PROGRESS Optimizing — 3,679/5,000 iterations (73.6%) — 1.9 it/s — elapsed 32m 34s — ETA 11m 42s
+2026-11-28T09:20:05 PROGRESS Optimizing — 3,689/5,000 iterations (73.8%) — 1.9 it/s — elapsed 32m 39s — ETA 11m 36s
+2026-11-28T09:20:10 PROGRESS Optimizing — 3,698/5,000 iterations (74.0%) — 1.9 it/s — elapsed 32m 44s — ETA 11m 31s
+2026-11-28T09:20:15 PROGRESS Optimizing — 3,707/5,000 iterations (74.1%) — 1.9 it/s — elapsed 32m 49s — ETA 11m 27s
+2026-11-28T09:20:21 PROGRESS Optimizing — 3,717/5,000 iterations (74.3%) — 1.9 it/s — elapsed 32m 55s — ETA 11m 22s
+2026-11-28T09:20:26 PROGRESS Optimizing — 3,727/5,000 iterations (74.5%) — 1.9 it/s — elapsed 33m 00s — ETA 11m 16s
+2026-11-28T09:20:32 PROGRESS Optimizing — 3,738/5,000 iterations (74.8%) — 1.9 it/s — elapsed 33m 05s — ETA 11m 10s
+2026-11-28T09:20:37 PROGRESS Optimizing — 3,748/5,000 iterations (75.0%) — 1.9 it/s — elapsed 33m 10s — ETA 11m 05s
+2026-11-28T09:20:42 PROGRESS Optimizing — 3,758/5,000 iterations (75.2%) — 1.9 it/s — elapsed 33m 16s — ETA 11m 00s
+2026-11-28T09:20:47 PROGRESS Optimizing — 3,768/5,000 iterations (75.4%) — 1.9 it/s — elapsed 33m 21s — ETA 10m 54s
+2026-11-28T09:20:53 PROGRESS Optimizing — 3,779/5,000 iterations (75.6%) — 1.9 it/s — elapsed 33m 26s — ETA 10m 48s
+2026-11-28T09:20:58 PROGRESS Optimizing — 3,790/5,000 iterations (75.8%) — 1.9 it/s — elapsed 33m 32s — ETA 10m 42s
+2026-11-28T09:21:04 PROGRESS Optimizing — 3,800/5,000 iterations (76.0%) — 1.9 it/s — elapsed 33m 37s — ETA 10m 37s
+2026-11-28T09:21:04 step 3800: loss = 26.4, umbilicus = 0.0, sym_dirichlet = 4.3, dense_spacing = 7.4, dense_normals = 14.7, min_spacing = 0.0
+2026-11-28T09:21:09 PROGRESS Optimizing — 3,810/5,000 iterations (76.2%) — 1.9 it/s — elapsed 33m 42s — ETA 10m 32s
+2026-11-28T09:21:14 PROGRESS Optimizing — 3,821/5,000 iterations (76.4%) — 1.9 it/s — elapsed 33m 48s — ETA 10m 26s
+2026-11-28T09:21:19 PROGRESS Optimizing — 3,831/5,000 iterations (76.6%) — 1.9 it/s — elapsed 33m 53s — ETA 10m 20s
+2026-11-28T09:21:24 PROGRESS Optimizing — 3,842/5,000 iterations (76.8%) — 1.9 it/s — elapsed 33m 58s — ETA 10m 14s
+2026-11-28T09:21:29 PROGRESS Optimizing — 3,852/5,000 iterations (77.0%) — 1.9 it/s — elapsed 34m 03s — ETA 10m 09s
+2026-11-28T09:21:35 PROGRESS Optimizing — 3,863/5,000 iterations (77.3%) — 1.9 it/s — elapsed 34m 08s — ETA 10m 03s
+2026-11-28T09:21:40 PROGRESS Optimizing — 3,873/5,000 iterations (77.5%) — 1.9 it/s — elapsed 34m 14s — ETA 9m 58s
+2026-11-28T09:21:45 PROGRESS Optimizing — 3,883/5,000 iterations (77.7%) — 1.9 it/s — elapsed 34m 19s — ETA 9m 52s
+2026-11-28T09:21:51 PROGRESS Optimizing — 3,894/5,000 iterations (77.9%) — 1.9 it/s — elapsed 34m 24s — ETA 9m 46s
+2026-11-28T09:21:56 PROGRESS Optimizing — 3,905/5,000 iterations (78.1%) — 1.9 it/s — elapsed 34m 30s — ETA 9m 40s
+2026-11-28T09:22:02 PROGRESS Optimizing — 3,915/5,000 iterations (78.3%) — 1.9 it/s — elapsed 34m 35s — ETA 9m 35s
+2026-11-28T09:22:07 PROGRESS Optimizing — 3,925/5,000 iterations (78.5%) — 1.9 it/s — elapsed 34m 41s — ETA 9m 30s
+2026-11-28T09:22:12 PROGRESS Optimizing — 3,934/5,000 iterations (78.7%) — 1.9 it/s — elapsed 34m 46s — ETA 9m 25s
+2026-11-28T09:22:18 PROGRESS Optimizing — 3,944/5,000 iterations (78.9%) — 1.9 it/s — elapsed 34m 51s — ETA 9m 20s
+2026-11-28T09:22:23 PROGRESS Optimizing — 3,955/5,000 iterations (79.1%) — 1.9 it/s — elapsed 34m 57s — ETA 9m 14s
+2026-11-28T09:22:28 PROGRESS Optimizing — 3,965/5,000 iterations (79.3%) — 1.9 it/s — elapsed 35m 02s — ETA 9m 09s
+2026-11-28T09:22:34 PROGRESS Optimizing — 3,975/5,000 iterations (79.5%) — 1.9 it/s — elapsed 35m 07s — ETA 9m 03s
+2026-11-28T09:22:39 PROGRESS Optimizing — 3,985/5,000 iterations (79.7%) — 1.9 it/s — elapsed 35m 12s — ETA 8m 58s
+2026-11-28T09:22:44 PROGRESS Optimizing — 3,995/5,000 iterations (79.9%) — 1.9 it/s — elapsed 35m 18s — ETA 8m 53s
+2026-11-28T09:22:49 step 4000: loss = 27.1, umbilicus = 0.0, sym_dirichlet = 5.2, dense_spacing = 7.3, dense_normals = 14.7, min_spacing = 0.0
+2026-11-28T09:22:50 PROGRESS Optimizing — 4,003/5,000 iterations (80.1%) — 1.9 it/s — elapsed 35m 23s — ETA 8m 49s
+2026-11-28T09:22:55 PROGRESS Optimizing — 4,013/5,000 iterations (80.3%) — 1.9 it/s — elapsed 35m 29s — ETA 8m 44s
+2026-11-28T09:23:01 PROGRESS Optimizing — 4,023/5,000 iterations (80.5%) — 1.9 it/s — elapsed 35m 34s — ETA 8m 38s
+2026-11-28T09:23:06 PROGRESS Optimizing — 4,033/5,000 iterations (80.7%) — 1.9 it/s — elapsed 35m 40s — ETA 8m 33s
+2026-11-28T09:23:11 PROGRESS Optimizing — 4,043/5,000 iterations (80.9%) — 1.9 it/s — elapsed 35m 45s — ETA 8m 28s
+2026-11-28T09:23:16 PROGRESS Optimizing — 4,055/5,000 iterations (81.1%) — 1.9 it/s — elapsed 35m 50s — ETA 8m 21s
+2026-11-28T09:23:22 PROGRESS Optimizing — 4,066/5,000 iterations (81.3%) — 1.9 it/s — elapsed 35m 56s — ETA 8m 15s
+2026-11-28T09:23:27 PROGRESS Optimizing — 4,076/5,000 iterations (81.5%) — 1.9 it/s — elapsed 36m 01s — ETA 8m 10s
+2026-11-28T09:23:32 PROGRESS Optimizing — 4,086/5,000 iterations (81.7%) — 1.9 it/s — elapsed 36m 06s — ETA 8m 04s
+2026-11-28T09:23:38 PROGRESS Optimizing — 4,096/5,000 iterations (81.9%) — 1.9 it/s — elapsed 36m 11s — ETA 7m 59s
+2026-11-28T09:23:43 PROGRESS Optimizing — 4,106/5,000 iterations (82.1%) — 1.9 it/s — elapsed 36m 16s — ETA 7m 54s
+2026-11-28T09:23:48 PROGRESS Optimizing — 4,116/5,000 iterations (82.3%) — 1.9 it/s — elapsed 36m 22s — ETA 7m 49s
+2026-11-28T09:23:54 PROGRESS Optimizing — 4,126/5,000 iterations (82.5%) — 1.9 it/s — elapsed 36m 27s — ETA 7m 43s
+2026-11-28T09:23:59 PROGRESS Optimizing — 4,136/5,000 iterations (82.7%) — 1.9 it/s — elapsed 36m 33s — ETA 7m 38s
+2026-11-28T09:24:04 PROGRESS Optimizing — 4,146/5,000 iterations (82.9%) — 1.9 it/s — elapsed 36m 38s — ETA 7m 33s
+2026-11-28T09:24:10 PROGRESS Optimizing — 4,156/5,000 iterations (83.1%) — 1.9 it/s — elapsed 36m 44s — ETA 7m 27s
+2026-11-28T09:24:15 PROGRESS Optimizing — 4,166/5,000 iterations (83.3%) — 1.9 it/s — elapsed 36m 49s — ETA 7m 22s
+2026-11-28T09:24:21 PROGRESS Optimizing — 4,176/5,000 iterations (83.5%) — 1.9 it/s — elapsed 36m 54s — ETA 7m 17s
+2026-11-28T09:24:26 PROGRESS Optimizing — 4,186/5,000 iterations (83.7%) — 1.9 it/s — elapsed 37m 00s — ETA 7m 12s
+2026-11-28T09:24:31 PROGRESS Optimizing — 4,195/5,000 iterations (83.9%) — 1.9 it/s — elapsed 37m 05s — ETA 7m 07s
+2026-11-28T09:24:34 step 4200: loss = 26.1, umbilicus = 0.0, sym_dirichlet = 4.2, dense_spacing = 7.6, dense_normals = 14.3, min_spacing = 0.0
+2026-11-28T09:24:36 PROGRESS Optimizing — 4,205/5,000 iterations (84.1%) — 1.9 it/s — elapsed 37m 10s — ETA 7m 02s
+2026-11-28T09:24:42 PROGRESS Optimizing — 4,215/5,000 iterations (84.3%) — 1.9 it/s — elapsed 37m 16s — ETA 6m 56s
+2026-11-28T09:24:47 PROGRESS Optimizing — 4,225/5,000 iterations (84.5%) — 1.9 it/s — elapsed 37m 21s — ETA 6m 51s
+2026-11-28T09:24:53 PROGRESS Optimizing — 4,236/5,000 iterations (84.7%) — 1.9 it/s — elapsed 37m 26s — ETA 6m 45s
+2026-11-28T09:24:58 PROGRESS Optimizing — 4,246/5,000 iterations (84.9%) — 1.9 it/s — elapsed 37m 32s — ETA 6m 40s
+2026-11-28T09:25:03 PROGRESS Optimizing — 4,255/5,000 iterations (85.1%) — 1.9 it/s — elapsed 37m 37s — ETA 6m 35s
+2026-11-28T09:25:08 PROGRESS Optimizing — 4,265/5,000 iterations (85.3%) — 1.9 it/s — elapsed 37m 42s — ETA 6m 30s
+2026-11-28T09:25:14 PROGRESS Optimizing — 4,275/5,000 iterations (85.5%) — 1.9 it/s — elapsed 37m 47s — ETA 6m 25s
+2026-11-28T09:25:19 PROGRESS Optimizing — 4,284/5,000 iterations (85.7%) — 1.9 it/s — elapsed 37m 53s — ETA 6m 20s
+2026-11-28T09:25:24 PROGRESS Optimizing — 4,294/5,000 iterations (85.9%) — 1.9 it/s — elapsed 37m 58s — ETA 6m 15s
+2026-11-28T09:25:30 PROGRESS Optimizing — 4,303/5,000 iterations (86.1%) — 1.9 it/s — elapsed 38m 03s — ETA 6m 10s
+2026-11-28T09:25:35 PROGRESS Optimizing — 4,312/5,000 iterations (86.2%) — 1.9 it/s — elapsed 38m 08s — ETA 6m 05s
+2026-11-28T09:25:40 PROGRESS Optimizing — 4,322/5,000 iterations (86.4%) — 1.9 it/s — elapsed 38m 14s — ETA 6m 00s
+2026-11-28T09:25:45 PROGRESS Optimizing — 4,332/5,000 iterations (86.6%) — 1.9 it/s — elapsed 38m 19s — ETA 5m 55s
+2026-11-28T09:25:51 PROGRESS Optimizing — 4,342/5,000 iterations (86.8%) — 1.9 it/s — elapsed 38m 25s — ETA 5m 49s
+2026-11-28T09:25:56 PROGRESS Optimizing — 4,352/5,000 iterations (87.0%) — 1.9 it/s — elapsed 38m 30s — ETA 5m 44s
+2026-11-28T09:26:01 PROGRESS Optimizing — 4,361/5,000 iterations (87.2%) — 1.9 it/s — elapsed 38m 35s — ETA 5m 39s
+2026-11-28T09:26:07 PROGRESS Optimizing — 4,371/5,000 iterations (87.4%) — 1.9 it/s — elapsed 38m 40s — ETA 5m 34s
+2026-11-28T09:26:12 PROGRESS Optimizing — 4,381/5,000 iterations (87.6%) — 1.9 it/s — elapsed 38m 45s — ETA 5m 29s
+2026-11-28T09:26:17 PROGRESS Optimizing — 4,391/5,000 iterations (87.8%) — 1.9 it/s — elapsed 38m 51s — ETA 5m 23s
+2026-11-28T09:26:22 PROGRESS Optimizing — 4,400/5,000 iterations (88.0%) — 1.9 it/s — elapsed 38m 56s — ETA 5m 19s
+2026-11-28T09:26:23 step 4400: loss = 26.4, umbilicus = 0.0, sym_dirichlet = 4.4, dense_spacing = 7.5, dense_normals = 14.6, min_spacing = 0.0
+2026-11-28T09:26:28 PROGRESS Optimizing — 4,410/5,000 iterations (88.2%) — 1.9 it/s — elapsed 39m 02s — ETA 5m 13s
+2026-11-28T09:26:33 PROGRESS Optimizing — 4,420/5,000 iterations (88.4%) — 1.9 it/s — elapsed 39m 07s — ETA 5m 08s
+2026-11-28T09:26:38 PROGRESS Optimizing — 4,430/5,000 iterations (88.6%) — 1.9 it/s — elapsed 39m 12s — ETA 5m 03s
+2026-11-28T09:26:44 PROGRESS Optimizing — 4,440/5,000 iterations (88.8%) — 1.9 it/s — elapsed 39m 17s — ETA 4m 57s
+2026-11-28T09:26:49 PROGRESS Optimizing — 4,449/5,000 iterations (89.0%) — 1.9 it/s — elapsed 39m 22s — ETA 4m 53s
+2026-11-28T09:26:54 PROGRESS Optimizing — 4,458/5,000 iterations (89.2%) — 1.9 it/s — elapsed 39m 27s — ETA 4m 48s
+2026-11-28T09:26:59 PROGRESS Optimizing — 4,468/5,000 iterations (89.4%) — 1.9 it/s — elapsed 39m 33s — ETA 4m 43s
+2026-11-28T09:27:05 PROGRESS Optimizing — 4,478/5,000 iterations (89.6%) — 1.9 it/s — elapsed 39m 38s — ETA 4m 37s
+2026-11-28T09:27:10 PROGRESS Optimizing — 4,488/5,000 iterations (89.8%) — 1.9 it/s — elapsed 39m 44s — ETA 4m 32s
+2026-11-28T09:27:15 PROGRESS Optimizing — 4,498/5,000 iterations (90.0%) — 1.9 it/s — elapsed 39m 49s — ETA 4m 27s
+2026-11-28T09:27:21 PROGRESS Optimizing — 4,508/5,000 iterations (90.2%) — 1.9 it/s — elapsed 39m 55s — ETA 4m 21s
+2026-11-28T09:27:26 PROGRESS Optimizing — 4,517/5,000 iterations (90.3%) — 1.9 it/s — elapsed 40m 00s — ETA 4m 17s
+2026-11-28T09:27:31 PROGRESS Optimizing — 4,527/5,000 iterations (90.5%) — 1.9 it/s — elapsed 40m 05s — ETA 4m 11s
+2026-11-28T09:27:36 PROGRESS Optimizing — 4,538/5,000 iterations (90.8%) — 1.9 it/s — elapsed 40m 10s — ETA 4m 05s
+2026-11-28T09:27:42 PROGRESS Optimizing — 4,548/5,000 iterations (91.0%) — 1.9 it/s — elapsed 40m 15s — ETA 4m 00s
+2026-11-28T09:27:47 PROGRESS Optimizing — 4,558/5,000 iterations (91.2%) — 1.9 it/s — elapsed 40m 20s — ETA 3m 55s
+2026-11-28T09:27:52 PROGRESS Optimizing — 4,567/5,000 iterations (91.3%) — 1.9 it/s — elapsed 40m 26s — ETA 3m 50s
+2026-11-28T09:27:57 PROGRESS Optimizing — 4,576/5,000 iterations (91.5%) — 1.9 it/s — elapsed 40m 31s — ETA 3m 45s
+2026-11-28T09:28:02 PROGRESS Optimizing — 4,586/5,000 iterations (91.7%) — 1.9 it/s — elapsed 40m 36s — ETA 3m 40s
+2026-11-28T09:28:08 PROGRESS Optimizing — 4,596/5,000 iterations (91.9%) — 1.9 it/s — elapsed 40m 41s — ETA 3m 35s
+2026-11-28T09:28:10 step 4600: loss = 26.6, umbilicus = 0.0, sym_dirichlet = 4.3, dense_spacing = 7.8, dense_normals = 14.4, min_spacing = 0.0
+2026-11-28T09:28:13 PROGRESS Optimizing — 4,607/5,000 iterations (92.1%) — 1.9 it/s — elapsed 40m 47s — ETA 3m 29s
+2026-11-28T09:28:19 PROGRESS Optimizing — 4,618/5,000 iterations (92.4%) — 1.9 it/s — elapsed 40m 52s — ETA 3m 23s
+2026-11-28T09:28:24 PROGRESS Optimizing — 4,629/5,000 iterations (92.6%) — 1.9 it/s — elapsed 40m 58s — ETA 3m 17s
+2026-11-28T09:28:29 PROGRESS Optimizing — 4,639/5,000 iterations (92.8%) — 1.9 it/s — elapsed 41m 03s — ETA 3m 12s
+2026-11-28T09:28:34 PROGRESS Optimizing — 4,648/5,000 iterations (93.0%) — 1.9 it/s — elapsed 41m 08s — ETA 3m 07s
+2026-11-28T09:28:40 PROGRESS Optimizing — 4,658/5,000 iterations (93.2%) — 1.9 it/s — elapsed 41m 14s — ETA 3m 02s
+2026-11-28T09:28:45 PROGRESS Optimizing — 4,668/5,000 iterations (93.4%) — 1.9 it/s — elapsed 41m 19s — ETA 2m 56s
+2026-11-28T09:28:50 PROGRESS Optimizing — 4,677/5,000 iterations (93.5%) — 1.9 it/s — elapsed 41m 24s — ETA 2m 52s
+2026-11-28T09:28:55 PROGRESS Optimizing — 4,686/5,000 iterations (93.7%) — 1.9 it/s — elapsed 41m 29s — ETA 2m 47s
+2026-11-28T09:29:01 PROGRESS Optimizing — 4,696/5,000 iterations (93.9%) — 1.9 it/s — elapsed 41m 34s — ETA 2m 41s
+2026-11-28T09:29:06 PROGRESS Optimizing — 4,707/5,000 iterations (94.1%) — 1.9 it/s — elapsed 41m 40s — ETA 2m 36s
+2026-11-28T09:29:11 PROGRESS Optimizing — 4,718/5,000 iterations (94.4%) — 1.9 it/s — elapsed 41m 45s — ETA 2m 30s
+2026-11-28T09:29:17 PROGRESS Optimizing — 4,729/5,000 iterations (94.6%) — 1.9 it/s — elapsed 41m 50s — ETA 2m 24s
+2026-11-28T09:29:22 PROGRESS Optimizing — 4,739/5,000 iterations (94.8%) — 1.9 it/s — elapsed 41m 56s — ETA 2m 19s
+2026-11-28T09:29:27 PROGRESS Optimizing — 4,750/5,000 iterations (95.0%) — 1.9 it/s — elapsed 42m 01s — ETA 2m 13s
+2026-11-28T09:29:33 PROGRESS Optimizing — 4,760/5,000 iterations (95.2%) — 1.9 it/s — elapsed 42m 06s — ETA 2m 07s
+2026-11-28T09:29:38 PROGRESS Optimizing — 4,770/5,000 iterations (95.4%) — 1.9 it/s — elapsed 42m 12s — ETA 2m 02s
+2026-11-28T09:29:43 PROGRESS Optimizing — 4,780/5,000 iterations (95.6%) — 1.9 it/s — elapsed 42m 17s — ETA 1m 57s
+2026-11-28T09:29:49 PROGRESS Optimizing — 4,789/5,000 iterations (95.8%) — 1.9 it/s — elapsed 42m 22s — ETA 1m 52s
+2026-11-28T09:29:54 PROGRESS Optimizing — 4,799/5,000 iterations (96.0%) — 1.9 it/s — elapsed 42m 27s — ETA 1m 47s
+2026-11-28T09:29:55 step 4800: loss = 26.0, umbilicus = 0.0, sym_dirichlet = 5.0, dense_spacing = 7.2, dense_normals = 13.8, min_spacing = 0.0
+2026-11-28T09:29:59 PROGRESS Optimizing — 4,809/5,000 iterations (96.2%) — 1.9 it/s — elapsed 42m 33s — ETA 1m 41s
+2026-11-28T09:30:04 PROGRESS Optimizing — 4,819/5,000 iterations (96.4%) — 1.9 it/s — elapsed 42m 38s — ETA 1m 36s
+2026-11-28T09:30:10 PROGRESS Optimizing — 4,829/5,000 iterations (96.6%) — 1.9 it/s — elapsed 42m 43s — ETA 1m 31s
+2026-11-28T09:30:15 PROGRESS Optimizing — 4,840/5,000 iterations (96.8%) — 1.9 it/s — elapsed 42m 49s — ETA 1m 25s
+2026-11-28T09:30:21 PROGRESS Optimizing — 4,850/5,000 iterations (97.0%) — 1.9 it/s — elapsed 42m 54s — ETA 1m 20s
+2026-11-28T09:30:26 PROGRESS Optimizing — 4,859/5,000 iterations (97.2%) — 1.9 it/s — elapsed 42m 59s — ETA 1m 15s
+2026-11-28T09:30:31 PROGRESS Optimizing — 4,868/5,000 iterations (97.4%) — 1.9 it/s — elapsed 43m 05s — ETA 1m 10s
+2026-11-28T09:30:36 PROGRESS Optimizing — 4,878/5,000 iterations (97.6%) — 1.9 it/s — elapsed 43m 10s — ETA 1m 05s
+2026-11-28T09:30:42 PROGRESS Optimizing — 4,887/5,000 iterations (97.7%) — 1.9 it/s — elapsed 43m 15s — ETA 1m 00s
+2026-11-28T09:30:47 PROGRESS Optimizing — 4,896/5,000 iterations (97.9%) — 1.9 it/s — elapsed 43m 20s — ETA 55s
+2026-11-28T09:30:52 PROGRESS Optimizing — 4,905/5,000 iterations (98.1%) — 1.9 it/s — elapsed 43m 25s — ETA 50s
+2026-11-28T09:30:57 PROGRESS Optimizing — 4,915/5,000 iterations (98.3%) — 1.9 it/s — elapsed 43m 31s — ETA 45s
+2026-11-28T09:31:02 PROGRESS Optimizing — 4,924/5,000 iterations (98.5%) — 1.9 it/s — elapsed 43m 36s — ETA 40s
+2026-11-28T09:31:07 PROGRESS Optimizing — 4,933/5,000 iterations (98.7%) — 1.9 it/s — elapsed 43m 41s — ETA 36s
+2026-11-28T09:31:13 PROGRESS Optimizing — 4,943/5,000 iterations (98.9%) — 1.9 it/s — elapsed 43m 47s — ETA 30s
+2026-11-28T09:31:18 PROGRESS Optimizing — 4,952/5,000 iterations (99.0%) — 1.9 it/s — elapsed 43m 52s — ETA 26s
+2026-11-28T09:31:23 PROGRESS Optimizing — 4,961/5,000 iterations (99.2%) — 1.9 it/s — elapsed 43m 57s — ETA 21s
+2026-11-28T09:31:29 PROGRESS Optimizing — 4,971/5,000 iterations (99.4%) — 1.9 it/s — elapsed 44m 02s — ETA 15s
+2026-11-28T09:31:34 PROGRESS Optimizing — 4,980/5,000 iterations (99.6%) — 1.9 it/s — elapsed 44m 08s — ETA 11s
+2026-11-28T09:31:39 PROGRESS Optimizing — 4,990/5,000 iterations (99.8%) — 1.9 it/s — elapsed 44m 13s — ETA 5s
+2026-11-28T09:31:45 PROGRESS Optimizing — 5,000/5,000 iterations (100.0%) — 1.9 it/s — elapsed 44m 18s — ETA 0s
+2026-11-28T09:31:45 PROGRESS Saving final checkpoint — checkpoint_fitted.ckpt — elapsed 0s
+2026-11-28T09:31:46 PROGRESS Computing satisfaction metrics and outputs — elapsed 0s
+2026-11-28T09:31:46 PROGRESS Evaluating verified patches — 0 patches — elapsed 0s
+2026-11-28T09:31:46 patch satisfaction: 0 patches, 0 quad centers, 0 forward + 0 inverse batches, 0.00s
+2026-11-28T09:31:46 satisfied_patches = 0/0 (0.0%)
+2026-11-28T09:31:46 satisfied_patches_area_weighted = 0.0/0.0 (0.0%)
+2026-11-28T09:31:46 boundary_satisfied_patches = 0/0 (0.0%)
+2026-11-28T09:31:46 satisfied_area = 0.0/0.0 (0.0%)
+2026-11-28T09:31:46 save_mesh fitted: winding range [10, 10)
+2026-11-28T09:31:46 PROGRESS Transforming final mesh — 0/1 chunks (0.0%) — elapsed 0s
+2026-11-28T09:31:46 splice rasterization: 0 eligible quads, 0 vertex batches, 0.00s
+2026-11-28T09:31:46 PROGRESS Writing final mesh windings — 0/20 windings (0.0%) — elapsed 0s
+2026-11-28T09:31:46 PROGRESS Writing final mesh windings — 20/20 windings (100.0%) — elapsed 0s — ETA 0s
+FIT_EXIT 0 09:31:47

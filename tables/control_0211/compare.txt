@@ -1,0 +1,2 @@
+corr ours-fwd vs published 1.000, rev vs published 0.118, blind vs published 0.160, fwd vs blind 0.160
+pixel share >0.5: fwd 0.0968 rev 0.0690 blind 0.0023 published 0.0968

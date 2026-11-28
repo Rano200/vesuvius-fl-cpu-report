@@ -1,0 +1,69 @@
+06:07:16 Lasagna dataset url-a017fb462b7116948ac6508458df3eea (https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json), array 2
+06:07:16 normals: packing 9,430 chunks of (32, 32, 32) into bricks of (32, 32, 32) x2 channel(s), <= 0.6 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/normals_g2
+06:07:17 normals: 2,000/9,430 chunks, 2,000 bricks kept (21%, 1s)
+06:07:18 normals: 4,000/9,430 chunks, 4,000 bricks kept (42%, 1s)
+06:07:18 normals: 6,000/9,430 chunks, 6,000 bricks kept (64%, 2s)
+06:07:19 normals: 8,000/9,430 chunks, 8,000 bricks kept (85%, 2s)
+06:07:19 Traceback (most recent call last):
+06:07:19   File "/tmp/fl/villa/spiral-fitting/pack_resident_pools.py", line 530, in <module>
+06:07:19     main(sys.argv[1:])
+06:07:19     ~~~~^^^^^^^^^^^^^^
+06:07:19   File "/tmp/fl/villa/spiral-fitting/pack_resident_pools.py", line 517, in main
+06:07:19     pack_arrays(arrays, out, label=kind, ct_masker=masker,
+06:07:19     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+06:07:19                 io_threads=args.io_threads, force=args.force,
+06:07:19                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+06:07:19                 lasagna_identity=source.identity)
+06:07:19                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+06:07:19   File "/tmp/fl/villa/spiral-fitting/pack_resident_pools.py", line 356, in pack_arrays
+06:07:19     for key, keep_idx, channel_bricks in executor.map(
+06:07:19                                          ~~~~~~~~~~~~^
+06:07:19             read_chunk, keys, chunksize=4):
+06:07:19             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+06:07:19   File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+06:07:19     yield _result_or_cancel(fs.pop())
+06:07:19           ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+06:07:19   File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+06:07:19     return fut.result(timeout)
+06:07:19            ~~~~~~~~~~^^^^^^^^^
+06:07:19   File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+06:07:19     return self.__get_result()
+06:07:19            ~~~~~~~~~~~~~~~~~^^
+06:07:19   File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+06:07:19     raise self._exception
+06:07:19   File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+06:07:19     result = ctx.run(self.task)
+06:07:19   File "/root/.local/share/uv/python/cpython-3.14.6-linux-x86_64-gnu/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+06:07:19     return fn(*args, **kwargs)
+06:07:19   File "/tmp/fl/villa/spiral-fitting/pack_resident_pools.py", line 312, in read_chunk
+06:07:19     channels.append(reader(_chunk_path(d, key, sep)).reshape(chunks))
+06:07:19                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+06:07:19   File "/tmp/fl/villa/spiral-fitting/pack_resident_pools.py", line 126, in read
+06:07:19     decoded = codec.decode(f.read())
+06:07:19   File "numcodecs/blosc.pyx", line 499, in numcodecs.blosc.Blosc.decode
+06:07:19   File "numcodecs/blosc.pyx", line 402, in numcodecs.blosc.decompress
+06:07:19 RuntimeError: error during blosc decompression: -1
+06:07:19 Command exited with non-zero status 1
+06:07:19 	Command being timed: ".venv/bin/python pack_resident_pools.py /tmp/fl/in/lasagna/PHerc0358.lasagna.json --as https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json --cache /tmp/fl/cache --what normals,grad_mag --io-threads 16 --verify 200"
+06:07:19 	User time (seconds): 1.80
+06:07:19 	System time (seconds): 1.28
+06:07:19 	Percent of CPU this job got: 107%
+06:07:19 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.87
+06:07:19 	Average shared text size (kbytes): 0
+06:07:19 	Average unshared data size (kbytes): 0
+06:07:19 	Average stack size (kbytes): 0
+06:07:19 	Average total size (kbytes): 0
+06:07:19 	Maximum resident set size (kbytes): 101536
+06:07:19 	Average resident set size (kbytes): 0
+06:07:19 	Major (requiring I/O) page faults: 20
+06:07:19 	Minor (reclaiming a frame) page faults: 27664
+06:07:19 	Voluntary context switches: 75762
+06:07:19 	Involuntary context switches: 13931
+06:07:19 	Swaps: 0
+06:07:19 	File system inputs: 878656
+06:07:19 	File system outputs: 1056048
+06:07:19 	Socket messages sent: 0
+06:07:19 	Socket messages received: 0
+06:07:19 	Signals delivered: 0
+06:07:19 	Page size (bytes): 4096
+06:07:19 	Exit status: 1

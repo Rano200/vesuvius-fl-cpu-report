@@ -1,0 +1,33 @@
+{
+ "nx": {
+  "requested": 29768,
+  "fetched": 8871,
+  "empty_404": 20897,
+  "failed": 0,
+  "cz": [
+   32,
+   39
+  ]
+ },
+ "ny": {
+  "requested": 29768,
+  "fetched": 8871,
+  "empty_404": 20897,
+  "failed": 0,
+  "cz": [
+   32,
+   39
+  ]
+ },
+ "grad_mag": {
+  "requested": 29768,
+  "fetched": 8871,
+  "empty_404": 20897,
+  "failed": 0,
+  "cz": [
+   32,
+   39
+  ]
+ },
+ "note": "curl parallel; 123 transfers code 000 re-requested (23 200, 100 404); 1 truncated chunk found by blosc check and refetched"
+}

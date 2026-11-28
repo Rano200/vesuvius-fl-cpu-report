@@ -1,0 +1,15 @@
+07:58:08 Lasagna dataset url-111a326a7598f8091d5d1d9545879a15 (https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/predictions/lasagna/20250821151701-lasagna-20260419180421/PHerc0826.lasagna.json), array 2
+07:58:08 normals: packing 7,682 chunks of (32, 32, 32) into bricks of (32, 32, 32) x2 channel(s), <= 0.5 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-111a326a7598f8091d5d1d9545879a15/normals_g2
+07:58:09 normals: 2,000/7,682 chunks, 2,000 bricks kept (26%, 1s)
+07:58:09 normals: 4,000/7,682 chunks, 4,000 bricks kept (52%, 1s)
+07:58:10 normals: 6,000/7,682 chunks, 6,000 bricks kept (78%, 2s)
+07:58:10 normals: 7,682/7,682 chunks, 7,682 bricks kept (100%, 3s)
+07:58:10 normals: done in 3s, 7,682 bricks = 0.5 GiB
+07:58:10 grad_mag: packing 7,682 chunks of (32, 32, 32) into bricks of (32, 32, 32) x1 channel(s), <= 0.2 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-111a326a7598f8091d5d1d9545879a15/grad_mag_g2
+07:58:11 grad_mag: 2,000/7,682 chunks, 2,000 bricks kept (26%, 0s)
+07:58:11 grad_mag: 4,000/7,682 chunks, 4,000 bricks kept (52%, 1s)
+07:58:11 grad_mag: 6,000/7,682 chunks, 6,000 bricks kept (78%, 1s)
+07:58:11 grad_mag: 7,682/7,682 chunks, 7,682 bricks kept (100%, 1s)
+07:58:11 grad_mag: done in 1s, 7,682 bricks = 0.2 GiB
+07:58:12 /tmp/fl/cache/lasagna/url-111a326a7598f8091d5d1d9545879a15/normals_g2: verified 200 random voxels x2 channel(s); all match (0 differ only under the CT mask)
+07:58:12 /tmp/fl/cache/lasagna/url-111a326a7598f8091d5d1d9545879a15/grad_mag_g2: verified 200 random voxels x1 channel(s); all match (0 differ only under the CT mask)

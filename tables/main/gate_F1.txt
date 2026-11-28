@@ -1,0 +1,7 @@
+GATE F1: PASS (evaluated 06:13, probe started 06:07:44, within 40 min)
+step lines: step 0 at 06:08:10 loss 59.0 ; step 200 at 06:11:46 loss 37.1 (latest below first)
+s/step (two step lines): 216 s / 200 steps = 1.08 s/step (early steps shared 4 cores with the vc_render_tifxyz build, which finished ~06:10)
+steady state from PROGRESS lines (212->393 its, 06:11:52->06:13:39): ~0.59 s/step (report only)
+probe: 400 steps, wall 5m47s, FIT_EXIT 0, checkpoint_fitted.ckpt written
+main N = floor(5400/1.08) = 5000 (inside [1000, 30000])
+dense_grad_mag_factor (config default) = 0.25 ; manifest grad_mag_factor = 1.0 (neither tuned)

@@ -1,0 +1,40 @@
+06:07:36 Lasagna dataset url-a017fb462b7116948ac6508458df3eea (https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json), array 2
+06:07:36 normals: packing 9,430 chunks of (32, 32, 32) into bricks of (32, 32, 32) x2 channel(s), <= 0.6 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/normals_g2
+06:07:37 normals: 2,000/9,430 chunks, 2,000 bricks kept (21%, 1s)
+06:07:38 normals: 4,000/9,430 chunks, 4,000 bricks kept (42%, 1s)
+06:07:38 normals: 6,000/9,430 chunks, 6,000 bricks kept (64%, 2s)
+06:07:38 normals: 8,000/9,430 chunks, 8,000 bricks kept (85%, 2s)
+06:07:38 normals: 9,430/9,430 chunks, 9,430 bricks kept (100%, 2s)
+06:07:38 normals: done in 2s, 9,430 bricks = 0.6 GiB
+06:07:38 grad_mag: packing 9,430 chunks of (32, 32, 32) into bricks of (32, 32, 32) x1 channel(s), <= 0.3 GiB, ct_mask=off -> /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/grad_mag_g2
+06:07:39 grad_mag: 2,000/9,430 chunks, 2,000 bricks kept (21%, 1s)
+06:07:39 grad_mag: 4,000/9,430 chunks, 4,000 bricks kept (42%, 1s)
+06:07:39 grad_mag: 6,000/9,430 chunks, 6,000 bricks kept (64%, 1s)
+06:07:39 grad_mag: 8,000/9,430 chunks, 8,000 bricks kept (85%, 1s)
+06:07:39 grad_mag: 9,430/9,430 chunks, 9,430 bricks kept (100%, 1s)
+06:07:39 grad_mag: done in 1s, 9,430 bricks = 0.3 GiB
+06:07:40 /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/normals_g2: verified 200 random voxels x2 channel(s); all match (0 differ only under the CT mask)
+06:07:40 /tmp/fl/cache/lasagna/url-a017fb462b7116948ac6508458df3eea/grad_mag_g2: verified 200 random voxels x1 channel(s); all match (0 differ only under the CT mask)
+06:07:40 	Command being timed: ".venv/bin/python pack_resident_pools.py /tmp/fl/in/lasagna/PHerc0358.lasagna.json --as https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/predictions/lasagna/20250821151737-lasagna-20260419180421/PHerc0358.lasagna.json --cache /tmp/fl/cache --what normals,grad_mag --io-threads 16 --verify 200 --force"
+06:07:40 	User time (seconds): 2.87
+06:07:40 	System time (seconds): 1.49
+06:07:40 	Percent of CPU this job got: 112%
+06:07:40 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.89
+06:07:40 	Average shared text size (kbytes): 0
+06:07:40 	Average unshared data size (kbytes): 0
+06:07:40 	Average stack size (kbytes): 0
+06:07:40 	Average total size (kbytes): 0
+06:07:40 	Maximum resident set size (kbytes): 368696
+06:07:40 	Average resident set size (kbytes): 0
+06:07:40 	Major (requiring I/O) page faults: 34
+06:07:40 	Minor (reclaiming a frame) page faults: 153798
+06:07:40 	Voluntary context switches: 108621
+06:07:40 	Involuntary context switches: 29127
+06:07:40 	Swaps: 0
+06:07:40 	File system inputs: 14640
+06:07:40 	File system outputs: 1826352
+06:07:40 	Socket messages sent: 0
+06:07:40 	Socket messages received: 0
+06:07:40 	Signals delivered: 0
+06:07:40 	Page size (bytes): 4096
+06:07:40 	Exit status: 0

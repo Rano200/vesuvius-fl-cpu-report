@@ -1,0 +1,75 @@
+{
+ "nx": {
+  "requested": 29768,
+  "fetched": 9430,
+  "empty_404": 20338,
+  "failed": 0,
+  "meta_present": {
+   ".zgroup": true,
+   ".zattrs": true,
+   "0/.zarray": false,
+   "1/.zarray": false,
+   "2/.zarray": true,
+   "3/.zarray": true,
+   "4/.zarray": true,
+   "5/.zarray": false
+  },
+  "cz": [
+   54,
+   61
+  ],
+  "cy_cx": [
+   0,
+   60
+  ]
+ },
+ "ny": {
+  "requested": 29768,
+  "fetched": 9430,
+  "empty_404": 20338,
+  "failed": 0,
+  "meta_present": {
+   ".zgroup": true,
+   ".zattrs": true,
+   "0/.zarray": false,
+   "1/.zarray": false,
+   "2/.zarray": true,
+   "3/.zarray": true,
+   "4/.zarray": true,
+   "5/.zarray": false
+  },
+  "cz": [
+   54,
+   61
+  ],
+  "cy_cx": [
+   0,
+   60
+  ]
+ },
+ "grad_mag": {
+  "requested": 29768,
+  "fetched": 9430,
+  "empty_404": 20338,
+  "failed": 0,
+  "meta_present": {
+   ".zgroup": true,
+   ".zattrs": true,
+   "0/.zarray": false,
+   "1/.zarray": false,
+   "2/.zarray": true,
+   "3/.zarray": true,
+   "4/.zarray": true,
+   "5/.zarray": false
+  },
+  "cz": [
+   54,
+   61
+  ],
+  "cy_cx": [
+   0,
+   60
+  ]
+ },
+ "note": "curl --parallel 64, retries 4; 181 transfers ended code 000 first pass, re-requested: 30 got 200, 151 were 404; 0 failed in the end"
+}

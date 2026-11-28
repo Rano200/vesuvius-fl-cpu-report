@@ -1,0 +1,5 @@
+main_w078 INFER_EXIT 0 wall 259s 07:14:50 | blind INFER_EXIT 0 wall 357s 07:20:47
+main_w077 INFER_EXIT 0 wall 365s 07:26:52 | blind INFER_EXIT 0 wall 98s 07:28:30
+main_w076 INFER_EXIT 0 wall 72s 07:29:42 | blind INFER_EXIT 0 wall 72s 07:30:54
+main_w075 INFER_EXIT 0 wall 343s 07:37:11 | blind INFER_EXIT 0 wall 517s 07:45:48
+main_w074 INFER_EXIT 0 wall 324s 07:51:12 | blind INFER_EXIT 0 wall 241s 07:55:13

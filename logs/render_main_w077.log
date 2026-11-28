@@ -1,0 +1,13 @@
+Remote zarr streaming: https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/
+zarr dataset size for group 0 [14744 7783 7783 ]
+Source dtype: uint8
+chunk shape [128 128 128 ]
+Voxel size (remote volume metadata): 9.362 micrometer
+Flip normals: on
+Surface interpolation: bicubic
+Timeout: 60 minutes
+Rendering: /tmp/fl/render/main_w077/mesh -> /tmp/fl/render/main_w077/sv17.zarr (zarr)
+ds_level=0 ds_scale=1 sA=1 Pg=1 render_scale=1
+rendering 8020x240 at scale 1 crop [8020×240 from (0,0)]
+  tile 119/126 (94%)  119.0 tiles/s  0m01s  eta 0m00s
+  tile 126/126 (100%)  119.7 tiles/s  0m01s  eta 0m00s

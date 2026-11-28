@@ -1,0 +1,4 @@
+villa main ee9198c85fc05b42505f98edf6a9703457fcb5d7
+villa ink  47a9c37f6f8e99afdab47bb46ad425aa726f5dc0
+configure-time fetch: vc-delta3d https://github.com/ScrollPrize/vc-delta3d.git tag v0.3.2 = 427248122a088bad7d5b1209ea55c311de3378bb
+configure-time fetch: libbacktrace https://github.com/ianlancetaylor/libbacktrace.git master (shallow) = 0b9b49cf4a2c9229fc052d6716e1528b2f23e91a

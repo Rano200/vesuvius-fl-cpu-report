@@ -1,0 +1,37 @@
+{
+  "format": "respool",
+  "version": 2,
+  "array_shape": [
+    3686,
+    1946,
+    1946
+  ],
+  "source_chunk_shape": [
+    32,
+    32,
+    32
+  ],
+  "brick_shape": [
+    32,
+    32,
+    32
+  ],
+  "grid_shape": [
+    116,
+    61,
+    61
+  ],
+  "rows": 9431,
+  "channels": [
+    "/tmp/fl/in/lasagna/PHerc0358_nx.ome.zarr/2",
+    "/tmp/fl/in/lasagna/PHerc0358_ny.ome.zarr/2"
+  ],
+  "channel_names": [
+    "PHerc0358_nx.ome.zarr/2",
+    "PHerc0358_ny.ome.zarr/2"
+  ],
+  "dtype": "u1",
+  "lasagna_identity": "url-a017fb462b7116948ac6508458df3eea",
+  "ct_mask": null,
+  "created": "2026-11-28T06:07:38+0000"
+}
